@@ -8,6 +8,29 @@ Nothing here is deleted. Every candidate gets an entry, in or out, with a date a
 |---|---|---|---|
 | 2026-11-21 | Claude Equity Research (quant-sentiment-ai/claude-equity-research) | None, slot 9 left open | Fails the maintained rule: last human commit Aug 22, 2026, last README change Aug 11, no releases, only a daily automated star-chart bot committing since. It passed on Nov 15 at 85 days; this week it crossed 90. Can return if the maintainer ships again |
 
+## Evaluated 2026-11-28, did not make the Top 20
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-11-28 | AI Berkshire (xbtlin/ai-berkshire) | In | Took open slot 9. 17,281 stars, MIT, last commit Nov 27, 22 skills verified in the repo, install test-passed Nov 28. Forced pass or fail with price bands through four investor lenses, 2,299 published reports across 114 companies. Caveats: mostly Chinese, partial US coverage, self-published track record unverified, README suggests --dangerously-skip-permissions |
+| 2026-11-28 | risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents) | Watchlist | Recheck: 495 stars (was 362), v0.10.1, last commit Nov 28, honest leaderboard (best LLM +7.2% in 2026 vs SPY +12.1%). Still no SKILL.md in the repo, pip package and MCP server not a native skill. First in line if it ships one |
+| 2026-11-28 | global-stock-data (simonlin1212/global-stock-data) | Watchlist | Recheck: 1,949 stars, last commit Nov 2, v2.3.0. Same author as 6, heavy overlap, nothing new this week |
+| 2026-11-28 | Kansoku (kansoku-trade/kansoku) | Watchlist | Recheck: 339 stars, v0.43.6 desktop release Nov 16. Still a Mac stock app, not a skill pack |
+| 2026-11-28 | MAIA Skill (Hainrixz/maia-skill) | Watchlist | Recheck: 158 stars, last commit Oct 25 was a watermark and license chore, effectively no substantive work since June. Drifting toward stale |
+| 2026-11-28 | Fadacai Portfolio (PatrickSUDO/fadacai-portfolio) | Watchlist | Recheck: 146 stars, last commit Nov 26 is an auto-generated trade-review runner commit, not maintainer product work. Most honest methodology on the watchlist, still a personal system with auto-exec, not a distributable skill |
+| 2026-11-28 | Alpha Skills (mphinance/alpha-skills) | Watchlist | Recheck: 33 stars, last commit Nov 12. No new activity since the order-lifecycle-safety skill landed. Thin and unproven |
+| 2026-11-28 | Oddly (KorroAi/oddly) | Watchlist | Recheck: 18 stars, quiet since Oct 10, 9 commits total. Correction: the 154 stars recorded Nov 21 was wrong, both the search API and a fresh page fetch return 18. Real SKILL.md, 11-gate method, 30-trade backtest, small sample, not independently replicated. Crosses the 90-day rule Jan 8, 2027 if no commit |
+| 2026-11-28 | claude-finance-skills (andreworia/claude-finance-skills) | Watchlist | Recheck: 28 stars, last commit Sep 10, 79 days quiet. Final warning: crosses the 90-day rule Dec 9, removed from the watchlist next week if still quiet. 1 covers the same jobs officially |
+| 2026-11-28 | Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md) | Watchlist | Recheck: 65 stars, last commit Oct 14, 45 days quiet. Overlaps 1, stays on watchlist |
+| 2026-11-28 | EODHD Claude Skills (EodHistoricalData/eodhd-claude-skills) | Rejected | 52 stars, last commit Oct 20. Vendor API adapter for a paid EODHD key, 72 endpoints. Overlaps 6 and 16 as a data layer, adds no research method |
+| 2026-11-28 | claude-for-financial-services-cn (jwangkun) | Rejected | 903 stars, but last commit Sep 14, 75 days quiet, and a Chinese adaptation of 1. Duplicate plus drifting stale |
+| 2026-11-28 | longbridge-statement-skill (BH-M87) | Rejected | 23 stars, last commit Jun 30, 151 days ago. Fails the 90-day rule outright |
+| 2026-11-28 | quant-skills (martoncse/quant-skills) | Rejected | 0 stars, created Nov 24. 12 strategy families plus a robustness module, but days old with zero adoption and no evidence |
+| 2026-11-28 | rhino-finance (Mol2017/rhino-finance) | Rejected | 0 stars, created Nov 26. One person's US-stock decision process as a skill, too early to judge |
+| 2026-11-28 | business-skills (thebuilderstribe26-ai/business-skills) | Rejected | 0 stars, created Nov 24. Generic 20-skill finance, accounting, and HR bundle, no adoption, no evidence |
+| 2026-11-28 | freelancer-tax-skill (jajpo-tools) | Rejected | 0 stars, created Nov 25. US freelancer taxes, overlaps 10 with no adoption and no track record |
+| 2026-11-28 | osdany-skills (osdanymnvs) | Rejected | 0 stars, created Nov 23. Finance pack of 7 skills in English and Spanish, days old, no adoption |
+
 ## Evaluated 2026-11-21, did not make the Top 20
 
 | Date evaluated | Skill | Verdict | Reason |
