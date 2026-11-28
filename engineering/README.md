@@ -2,8 +2,8 @@
 
 A weekly curated list. Software engineering only, no fluff.
 
-Last updated: 2026-11-21 (v3, no swaps)
-Next curation: Saturday 2026-11-28, around 9am PT
+Last updated: 2026-11-28 (v3, no swaps)
+Next curation: Saturday 2026-12-05, around 9am PT
 Rule: always 20. One in, one out. Dropped skills move to archive, never deleted.
 
 Browse it as a simple site: https://aiships.github.io/engineering-claude-skills/
@@ -95,19 +95,21 @@ Both names have many mirrors. Use the linked repos. Do not install a fork withou
 
 Did not make v3. First in line if a Top 20 slot opens:
 
-- Context Mode (mksglu/context-mode): MCP server plus hooks that shrink tool output before it reaches the context window. 34,357 stars, v2.2.1 released Nov 17. One independent test (yoDEV, Nov 19) cut a 174 KB log to 6.5 KB with all three failures kept, but it measured the plumbing only, no live model session, and no compaction test. The author's own 98 percent headline counts bytes, not tokens, and the scripts were hand-written for files already seen. License is Elastic 2.0, not open source, and the Gateway routes requests through the vendor's server and keeps session records. Closest challenger to 19. Stays watchlist until a live-session replication lands. Install path verified Nov 21: plugin manifest and marketplace file exist in the repo
-- Claude-BugHunter (elementalsouls/Claude-BugHunter): 83 skills and 15 commands for bug hunting, patterns from 681 disclosed HackerOne reports. 15,553 stars, up 9,300 in a week, number one trending Nov 18. Evidence is thin: self-reported red-team experience, no measured outcomes. Offense framing sits awkwardly in a general list
-- spec-kit (github/spec-kit): GitHub's official spec-driven development toolkit, 150,916 stars, active Nov 20. Big adoption, no independent outcome evidence, and it duplicates the workflow jobs in 1, 3, 5, and 6
-- cloudflare/security-audit-skill: six-phase security audit skill from Cloudflare's internal vuln-hunting harness, 76,573 stars. Last commit Sep 14, 68 days ago, inside the rule but quiet for 8 weeks. Overlaps 4's security role and 1's verification
-- ponytail (DietrichGebert/ponytail): one skill that makes the agent write less code. 196,168 stars, last commit Oct 29. Author claims only: minus 53 percent code, minus 41 percent time, minus 26 percent cost. No independent replication
-- emilkowalski/skills: design-engineering skills, 58,599 stars, active Nov 15. Overlaps 13 and 14, no outcome evidence
-- Hallmark (Nutlope/hallmark): anti-slop design with 50 themes and a browser lint, alternative to 13. 58,944 stars, up 4,100 in a week, still no head-to-head vs 13 and 14
-- react-best-practices (vercel-labs/agent-skills): 40+ React and Next.js performance rules from Vercel Engineering, 34,654 stars. Distinct from 10: performance, not design. No benchmarks yet, last commit Nov 20
-- GitNexus (abhigyanpatwari/GitNexus): client-side knowledge graph with built-in RAG, alternative to 15. Very active, last commit Nov 21, still no head-to-head vs 15
-- open-gsd/gsd-core: the official successor to the archived GSD, install with npx @opengsd/gsd-core. Active Nov 21, still no published evals vs 4 and 5
+- Modern Web Guidance (GoogleChrome/modern-web-guidance): 211 expert-vetted guides (CSS, HTML, JS, performance, accessibility, security) stewarded by Chrome, Edge, Firefox, and MDN, plus a legacy-scan CLI. 27,293 stars, about 7,000 on Nov 15, up about 20,000 in 13 days around the v1.0 launch Nov 10. Apache-2.0, installs with npx modern-web-guidance or as a Claude Code plugin. Closest challenger to 11 this week, held: Chrome's own tests report agents passing about 50 percent of checks without it and about 90 percent with it, but that benchmark is vendor-run with no independent replication, and it displaces an official Anthropic skill whose job (artifact scaffolding) is not MWG's job (web correctness). Stays watchlist until an independent test lands
+- SkillSpector (NVIDIA/SkillSpector): scans skills before install, 64-68 patterns, risk score 0-100, SARIF output. 28,033 stars, last commit Nov 28, Apache-2.0. Evidence base is a published study of 31,132 skills: 26.1 percent vulnerable, 5.2 percent likely malicious. First in line if a safety slot opens
+- Context Mode (mksglu/context-mode): MCP server plus hooks that shrink tool output before it reaches the context window. 34,559 stars, v2.2.4 released Nov 25. New negative evidence this week: a stet.sh live-session study (140 Codex and GPT-5.6 runs, 10 real tasks, each arm run twice, published about Nov 11) found Context Mode used 94 percent and 46 percent MORE tokens than baseline in the two runs, and 72 percent and 33 percent more cost. Caveman was plus 7 and minus 11 percent, Ponytail plus 16 and minus 1 percent, no consistent saving. Only switching to the cheaper model saved money reliably (minus 49 percent cost). Caveat: it ran on Codex with GPT-5.6, not Claude Code, so it does not directly measure Claude Code behavior, but it is the only live-session evidence on Context Mode. Stays blocked on the watchlist. License is Elastic 2.0, not open source, and the Gateway routes requests through the vendor's server and keeps session records
+- Claude-BugHunter (elementalsouls/Claude-BugHunter): 83 skills and 15 commands for bug hunting, patterns from 681 disclosed HackerOne reports. 26,970 stars, up 11,417 in a week, number one trending. Evidence is thin: self-reported red-team experience, no measured outcomes. Offense framing sits awkwardly in a general list
+- spec-kit (github/spec-kit): GitHub's official spec-driven development toolkit, 152,606 stars, last commit Nov 25. Big adoption, no independent outcome evidence, and it duplicates the workflow jobs in 1, 3, 5, and 6
+- cloudflare/security-audit-skill: six-phase security audit skill from Cloudflare's internal vuln-hunting harness, 79,501 stars. Last commit Sep 14, 75 days ago, crosses the 90-day rule Dec 13 if nothing lands. Overlaps 4's security role and 1's verification
+- ponytail (DietrichGebert/ponytail): one skill that makes the agent write less code. 200,637 stars, last commit Nov 22. Author claims only: minus 53 percent code, minus 41 percent time, minus 26 percent cost. No independent replication
+- emilkowalski/skills: design-engineering skills, 60,801 stars, last commit Nov 15. Overlaps 13 and 14, no outcome evidence
+- Hallmark (Nutlope/hallmark): anti-slop design with 50 themes and a browser lint, alternative to 13. 62,383 stars, last commit Nov 11, still no head-to-head vs 13 and 14
+- react-best-practices (vercel-labs/agent-skills): 40+ React and Next.js performance rules from Vercel Engineering, 35,073 stars. Distinct from 10: performance, not design. No benchmarks yet, last commit Nov 20
+- GitNexus (abhigyanpatwari/GitNexus): client-side knowledge graph with built-in RAG, alternative to 15. Very active, last commit Nov 28, still no head-to-head vs 15
+- open-gsd/gsd-core: the official successor to the archived GSD, install with npx @opengsd/gsd-core. Active Nov 28, still no published evals vs 4 and 5
 - Graphify (Graphify-Labs/graphify): codebase knowledge graph with a /graphify skill, alternative to 15. The Nov 2026 head-to-head found it cut reading about 12 percent but did not improve answer accuracy, so it stays a watchlist alternative, not a swap
-- Unslop (heydamir/unslop): staged UI review, 19,649 stars. Overlaps 13 and 14, no comparative evaluation yet. Active Nov 15
-- MCode Stack (MiniMax-AI/mcode-stack): harness engineering skills from the MiniMax Code team, MIT, 740 stars, 10 days old, no published evals. Standouts: independent-review, long-command-check, subagent-split-check. Active Nov 11, still no evals
+- Unslop (heydamir/unslop): staged UI review, 22,984 stars. Overlaps 13 and 14, no comparative evaluation yet. Active Nov 15
+- MCode Stack (MiniMax-AI/mcode-stack): harness engineering skills from the MiniMax Code team, MIT, 748 stars, last commit Nov 11, weakest watchlist item. Standouts: independent-review, long-command-check, subagent-split-check. Still no evals
 - Pristine: UI critique skill, no verified repo yet
 - playwright-cli skill: browser QA through an npm package, overlaps 12
 
