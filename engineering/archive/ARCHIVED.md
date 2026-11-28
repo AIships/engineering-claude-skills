@@ -8,6 +8,28 @@ The only things that skip the archive are trash: dead repos with no README, brok
 
 | Date evaluated | Skill | Verdict | Reason |
 |---|---|---|---|
+| 2026-11-28 | Modern Web Guidance (GoogleChrome/modern-web-guidance) | Watchlist | 211 expert-vetted web guides stewarded by Chrome, Edge, Firefox, MDN, plus a legacy-scan CLI. 27,293 stars, up about 20,000 in 13 days around v1.0 Nov 10, Apache-2.0. Closest challenger to 11 this week, held: the 50 to 90 percent pass-rate benchmark is vendor-run with no independent replication, and it displaces an official skill with a different job. No test-install run since the swap was not taken |
+| 2026-11-28 | SkillSpector (NVIDIA/SkillSpector) | Watchlist | Scans skills before install, 64-68 patterns, risk score 0-100, SARIF output. 28,033 stars, last commit Nov 28, Apache-2.0. Evidence base is a published study of 31,132 skills: 26.1 percent vulnerable, 5.2 percent likely malicious. First in line if a safety slot opens |
+| 2026-11-28 | elephant-goldfish-model (google/elephant-goldfish-model) | Watchlist | 23,604 stars, last commit Nov 25. No outcome evidence yet |
+| 2026-11-28 | plannotator (backnotprop/plannotator) | Watchlist | 15,521 stars, last commit Nov 28. No outcome evidence yet |
+| 2026-11-28 | open-code-review (alibaba/open-code-review) | Watchlist | 57,039 stars, last commit Nov 25. Needs a read before a stronger call |
+| 2026-11-28 | astryx (meta/astryx) | Watchlist | 33,649 stars, last commit Nov 28. Component library, not a skill |
+| 2026-11-28 | billion-context (ranxianglei/billion-context) | Watchlist | 8,657 stars, last commit Nov 28. Overlaps slot 17, low priority |
+| 2026-11-28 | t3code (pingdotgg/t3code) | Rejected | 82,756 stars. Phone client for agents, out of scope, not a skill |
+| 2026-11-28 | orca (stablyai/orca) | Rejected | 143,518 stars. Platform and runtime, out of scope, not a skill |
+| 2026-11-28 | Context Mode (mksglu/context-mode) | Watchlist | Recheck: 34,559 stars, v2.2.4 Nov 25. New negative live-session evidence: stet.sh study, 140 Codex and GPT-5.6 runs, Context Mode used 94 and 46 percent more tokens than baseline. Caveman and Ponytail showed no consistent saving. Only a cheaper model saved money. Caveat: Codex, not Claude Code, but the only live-session evidence. Stays blocked |
+| 2026-11-28 | Claude-BugHunter (elementalsouls/Claude-BugHunter) | Watchlist | Recheck: 26,970 stars, up 11,417 in a week, number one trending, last commit Nov 28. Still zero measured outcomes |
+| 2026-11-28 | spec-kit (github/spec-kit) | Watchlist | Recheck: 152,606 stars, last commit Nov 25. Duplicates 1, 3, 5, and 6, still no independent outcome evidence |
+| 2026-11-28 | cloudflare/security-audit-skill | Watchlist | Recheck: 79,501 stars, last commit Sep 14 unchanged, 75 days quiet. Crosses the 90-day rule Dec 13 if nothing lands |
+| 2026-11-28 | ponytail (DietrichGebert/ponytail) | Watchlist | Recheck: 200,637 stars, last commit Nov 22. Still no independent replication of the author claims |
+| 2026-11-28 | emilkowalski/skills | Watchlist | Recheck: 60,801 stars, last commit Nov 15. Overlaps 13 and 14, no outcome evidence |
+| 2026-11-28 | Hallmark (Nutlope/hallmark) | Watchlist | Recheck: 62,383 stars, last commit Nov 11. Still no head-to-head vs 13 and 14 |
+| 2026-11-28 | react-best-practices (vercel-labs/agent-skills) | Watchlist | Recheck: 35,073 stars, last commit Nov 20. Still no benchmarks |
+| 2026-11-28 | GitNexus (abhigyanpatwari/GitNexus) | Watchlist | Recheck: 48,951 stars, last commit Nov 28. Still no head-to-head vs 15 |
+| 2026-11-28 | open-gsd/gsd-core | Watchlist | Recheck: 11,908 stars, last commit Nov 28. Still no published evals vs 4 and 5 |
+| 2026-11-28 | Graphify (Graphify-Labs/graphify) | Watchlist | Recheck: 154,518 stars, last commit Nov 28. Known result stands (12 percent reading cut, no accuracy gain) |
+| 2026-11-28 | Unslop (heydamir/unslop) | Watchlist | Recheck: 22,984 stars, last commit Nov 15. Still no comparative evaluation vs 13 and 14 |
+| 2026-11-28 | MCode Stack (MiniMax-AI/mcode-stack) | Watchlist | Recheck: 748 stars, last commit Nov 11. Still no published evals, weakest watchlist item |
 | 2026-11-21 | Context Mode (mksglu/context-mode) | Watchlist | MCP server plus hooks that shrink tool output. 34,357 stars, v2.2.1 Nov 17. yoDEV test Nov 19 cut a 174 KB log to 6.5 KB with all three failures kept, but measured plumbing only, no live model session. Author 98 percent counts bytes not tokens, scripts hand-written for seen files. Elastic 2.0 license, Gateway routes requests through vendor server. Install path verified Nov 21. Closest challenger to 19, stays watchlist |
 | 2026-11-21 | Claude-BugHunter (elementalsouls/Claude-BugHunter) | Watchlist | 83 bug-hunting skills from 681 HackerOne reports, 15,553 stars, up 9,300 in a week, number one trending Nov 18. Evidence thin: self-reported red-team experience, no measured outcomes. Offense framing awkward in a general list |
 | 2026-11-21 | spec-kit (github/spec-kit) | Watchlist | GitHub official spec-driven toolkit, 150,916 stars, active Nov 20. No independent outcome evidence, duplicates workflow jobs in 1, 3, 5, and 6 |
