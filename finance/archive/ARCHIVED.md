@@ -2,6 +2,26 @@
 
 Nothing here is deleted. Every candidate gets an entry, in or out, with a date and a reason. The only things that skip the archive are trash: dead repos with no README, broken installs, spam, duplicates with nothing new. About 35 trash repos were dropped without entries on day one (zero-star one-offs, a repo that now 404s, NFT and prediction-market bots, marketing clones).
 
+## Dropped from watchlist 2026-12-05
+
+| Date dropped | Skill | Reason |
+|---|---|---|
+| 2026-12-05 | claude-finance-skills (andreworia/claude-finance-skills) | Last commit Sep 10, 86 days quiet. Crosses the 90-day rule Dec 9. Removed per the Nov 28 final warning. 1 covers the same IB/PE valuation jobs officially |
+
+## Evaluated 2026-12-05, did not make the Top 20
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-05 | risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents) | Watchlist | Recheck: last commit Dec 4, still no SKILL.md at the repo root and no skills/ or claude-skills/ directory. Still a pip package and MCP server, not a native skill. Flag for later: the README advertises paper and live trading on 10 brokers, so any future skill needs its approval gating checked |
+| 2026-12-05 | global-stock-data (simonlin1212/global-stock-data) | Watchlist | Recheck: last commit Nov 2, nothing new. Same author as 6, heavy overlap |
+| 2026-12-05 | Kansoku (kansoku-trade/kansoku) | Watchlist | Recheck: last commit Nov 16. Still a Mac stock app, not a skill pack |
+| 2026-12-05 | MAIA Skill (Hainrixz/maia-skill) | Watchlist | Recheck: last commit Oct 25, effectively no substantive work since June. Drifting toward stale |
+| 2026-12-05 | Fadacai Portfolio (PatrickSUDO/fadacai-portfolio) | Watchlist | Recheck: last commit Nov 30. Still a personal system with auto-exec, not a distributable skill |
+| 2026-12-05 | Alpha Skills (mphinance/alpha-skills) | Watchlist | Recheck: last commit Nov 12. Still thin and unproven |
+| 2026-12-05 | Oddly (KorroAi/oddly) | Watchlist | Recheck: quiet since Oct 10, 56 days. Crosses the 90-day rule Jan 8, 2027 if no commit |
+| 2026-12-05 | Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md) | Watchlist | Recheck: last commit Oct 14, 52 days quiet. Overlaps 1 |
+| 2026-12-05 | Buffett library (hft.md/warren-buffett, @RitOnchain) | Rejected | A curated index page that went viral this week, not a skill pack. One 52-line checklist skill, the rest links to other people's projects. Duplicates 9's Buffett-lens job with far less evidence. Note: the most-starred linked skill, agi-now/buffett-skills (888 stars), has no license |
+
 ## Dropped 2026-11-21
 
 | Date dropped | Skill | Replaced by | Reason |
