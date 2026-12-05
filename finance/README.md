@@ -2,9 +2,9 @@
 
 A weekly curated list for retail investors and traders. Ranked by outcomes, not checklists.
 
-Last updated Nov 28, 2026 (v1). 19 of 20 slots filled. Slot 9 filled this week (see changelog); slot 20 still open on purpose. We do not pad.
+Last updated Dec 5, 2026 (v1). 19 of 20 slots filled. Slot 9 filled Nov 28 (see changelog); slot 20 still open on purpose. We do not pad.
 
-Star counts checked Nov 28, 2026. They move daily. Treat them as an adoption signal, not proof of quality.
+Star counts checked Nov 28, 2026, except #2 checked Dec 5. They move daily. Treat them as an adoption signal, not proof of quality.
 
 ## The honest part first
 
@@ -22,7 +22,7 @@ Out: crypto pump bots, guaranteed-returns hype, signal-selling, anything that pl
 | # | Skill | Lane | Stars | What it does |
 |---|---|---|---|---|
 | 1 | [Claude for Financial Services](https://github.com/anthropics/financial-services) | Investing research | 41.6k | Anthropic's official finance plugins: comps, DCF, LBO, earnings, 3-statement models, plus named research agents |
-| 2 | [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills) | Investing process | 8.8k | 74 skills for individual investors: regime checks, screeners, position sizing, trade planning, journaling, postmortems |
+| 2 | [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills) | Investing process | 9.7k | 74 skills for individual investors: regime checks, screeners, position sizing, trade planning, journaling, postmortems |
 | 3 | [Day Trader Skill](https://github.com/Jakeschincariol/day-trader-skill) | Trading | 10.0k | 11 skills: chart scanner, news monitor, entry timer, exit planner, a 10,000-replay setup tester, risk and budget gates |
 | 4 | [Finance Skills](https://github.com/himself65/finance-skills) | Investing research | 3.6k | Analysis library: correlation, liquidity, market analysis, TradingView reader |
 | 5 | [Trader Skill](https://github.com/Jakeschincariol/trader-skill) | Investing research | 2.2k | 13F copycat portfolios from SEC filings, Congress trade tracker, earnings analyst, tax lots, rebalancing |
@@ -56,21 +56,20 @@ Out: crypto pump bots, guaranteed-returns hype, signal-selling, anything that pl
 - **14, Finance Assistant:** tiny adoption (55 stars). It is here because the personal finance lane is nearly empty and this one is genuinely built: deterministic calculators, data never leaves your machine, 1,630 tests claimed by the author.
 - **16, Longbridge:** portfolio features need a Longbridge account. A data and access layer, not advice.
 - **17, Anti-Gambling Trader:** Traditional Chinese, Taiwan-market focused.
-- **18, Serenity Stock Choke:** one named investor's public method distilled into a skill. A method label, not an endorsement. Flag: 53 days quiet as of Nov 28, no commit since Oct 6. If it stays quiet past Jan 4, 2027 it crosses the 90-day rule and leaves the list.
+- **18, Serenity Stock Choke:** one named investor's public method distilled into a skill. A method label, not an endorsement. Flag: 60 days quiet as of Dec 5, no commit since Oct 6. If it stays quiet past Jan 4, 2027 it crosses the 90-day rule and leaves the list.
 - **19, Portfolio123:** needs a paid Portfolio123 subscription. 23 stars is minimal adoption, the weakest pass on this list. It passes on verifiability and a job nothing else does.
 
 ## Watchlist for next Saturday
 
 Did not make v1. First in line if a slot opens:
 
-- risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents): AI trading agents for US stocks with minute-level news replay, no look-ahead bias, frozen 2020/2022/2026 markets, paper-trading agents ranked vs SPY on a public leaderboard. 495 stars, created Nov 12, MIT, last commit Nov 28, v0.10.1. The leaderboard is honest: the best LLM is +7.2% in 2026 vs SPY +12.1%, buying the market won. Still blocked on the same point: no SKILL.md in the repo, it is a pip package and MCP server, not a native Claude skill. First in line if it ships one, revisit in 1-2 weeks
+- risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents): AI trading agents for US stocks with minute-level news replay, no look-ahead bias, frozen 2020/2022/2026 markets, paper-trading agents ranked vs SPY on a public leaderboard. Last commit Dec 4. The leaderboard is honest: the best LLM is +7.2% in 2026 vs SPY +12.1%, buying the market won. Still blocked on the same point: no SKILL.md in the repo, it is a pip package and MCP server, not a native Claude skill. First in line if it ships one, rechecked Dec 5
 - global-stock-data (simonlin1212/global-stock-data): US/global sibling of 6, 1,949 stars. v2.3.0 added a US macro layer (BLS, jobless claims). Last commit Nov 2, same author as 6, heavy overlap, nothing new this week
 - Kansoku (kansoku-trade/kansoku): trading discipline skills inside a Mac stock app. 339 stars, v0.43.6 desktop release Nov 16. License unclear, app-first, not a skill pack
 - MAIA Skill (Hainrixz/maia-skill): multi-agent market analysis, multi-asset including crypto, overlaps 4. 158 stars, last commit Oct 25 and that was a watermark and license chore, effectively quiet since June
 - Fadacai Portfolio (PatrickSUDO/fadacai-portfolio): research framework with a thesis ledger. Traditional Chinese. Extremely active with honest methodology: pre-registered shadow-account conditions, published "no edge" findings. But it is a personal system (clone a workspace, fill .env with your own keys and broker creds, Telegram auto-push, scheduled runners), not a distributable skill, and auto-execution remains. Stays watchlist until it ships as an installable skill without auto-exec
 - Alpha Skills (mphinance/alpha-skills): backtesting and edge research, 33 stars, edge claims unverified. New order-lifecycle-safety skill and a skill-warden linter are a good safety angle, still thin
-- Oddly (KorroAi/oddly): SEC odd-lot tender offer scanner with backtest. 18 stars (the 154 recorded Nov 21 was wrong, corrected this week), AGPL, quiet since Oct 10. Genuinely distinct niche, minimal adoption, crosses the 90-day rule Jan 8, 2027 if no commit
-- claude-finance-skills (andreworia/claude-finance-skills): IB/PE valuation skills, but 1 covers the same jobs officially. 28 stars, 79 days quiet, crosses the 90-day rule Dec 9. Removed from the watchlist next week if still quiet
+- Oddly (KorroAi/oddly): SEC odd-lot tender offer scanner with backtest. 18 stars (the 154 recorded Nov 21 was wrong, corrected Nov 28), AGPL, quiet since Oct 10. Genuinely distinct niche, minimal adoption, crosses the 90-day rule Jan 8, 2027 if no commit
 - Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md): DCF and modeling toolkit, overlaps 1, license not standardized, quiet since Oct 14
 
 ## Left out on purpose
