@@ -4,6 +4,33 @@ Nothing here is deleted. A skill moves here when it leaves the Top 20, and every
 
 The only things that skip the archive are trash: dead repos with no README, broken installs that cannot be fixed, spam, or duplicates with nothing new. Those are not worth the bytes.
 
+## Evaluated 2026-12-05, did not make the Top 20
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-05 | Modern Web Guidance (GoogleChrome/modern-web-guidance) | Watchlist | Recheck: 29,211 stars, last commit Nov 30. Closest challenger to 11 again, held: still no independent replication of the 50 to 90 percent vendor benchmark, and it displaces an official skill with a different job |
+| 2026-12-05 | SkillSpector (NVIDIA/SkillSpector) | Watchlist | Recheck: 28,852 stars, last commit Dec 4. Still first in line if a safety slot opens |
+| 2026-12-05 | Claude-BugHunter (elementalsouls/Claude-BugHunter) | Watchlist | Recheck: 35,524 stars, up about 8,500 in a week, last commit Dec 5. Still zero measured outcomes |
+| 2026-12-05 | Anatomy (wheresryan22/anatomy) | Rejected | 30,504 stars, MIT, created Oct 8, last commit Oct 18. Explains an idea by building it as a crafted interactive isometric machine drawing in SVG, WebGL, and 3D. Visualization and explainer work, not an engineering workflow; overlaps 18 (Diagram Design) with no outcome evidence |
+| 2026-12-05 | Hyperframes (heygen-com/hyperframes) | Rejected | About 94k stars. Writes a web page, gets a rendered video. Creative video work, out of scope for software engineering |
+| 2026-12-05 | Context Mode (mksglu/context-mode) | Watchlist | Recheck: 34,859 stars, last commit Dec 5. Still blocked by the stet.sh live-session evidence (more tokens and cost than baseline, Codex and GPT-5.6) |
+| 2026-12-05 | spec-kit (github/spec-kit) | Watchlist | Recheck: last commit Dec 4. Still no independent outcome evidence, duplicates 1, 3, 5, and 6 |
+| 2026-12-05 | cloudflare/security-audit-skill | Watchlist | Recheck: still Sep 14, 82 days quiet. Crosses the 90-day rule Dec 13 if nothing lands; drops off the watchlist next week if still quiet |
+| 2026-12-05 | ponytail (DietrichGebert/ponytail) | Watchlist | Recheck: 205,097 stars, last commit Nov 22. Still author claims only, no independent replication |
+| 2026-12-05 | emilkowalski/skills | Watchlist | Recheck: last commit Dec 2. Overlaps 13 and 14, no outcome evidence |
+| 2026-12-05 | Hallmark (Nutlope/hallmark) | Watchlist | Recheck: last commit Nov 11. Still no head-to-head vs 13 and 14 |
+| 2026-12-05 | react-best-practices (vercel-labs/agent-skills) | Watchlist | Recheck: last commit Nov 20. Still no benchmarks |
+| 2026-12-05 | GitNexus (abhigyanpatwari/GitNexus) | Watchlist | Recheck: last commit Dec 5. Still no head-to-head vs 15 |
+| 2026-12-05 | open-gsd/gsd-core | Watchlist | Recheck: last commit Dec 5. Still no published evals vs 4 and 5 |
+| 2026-12-05 | Graphify (Graphify-Labs/graphify) | Watchlist | Recheck: last commit Dec 3. Known result stands (12 percent reading cut, no accuracy gain) |
+| 2026-12-05 | Unslop (heydamir/unslop) | Watchlist | Recheck: last commit Dec 4. Still no comparative evaluation vs 13 and 14 |
+| 2026-12-05 | MCode Stack (MiniMax-AI/mcode-stack) | Watchlist | Recheck: last commit Nov 11. Still no published evals, weakest watchlist item |
+| 2026-12-05 | elephant-goldfish-model (google/elephant-goldfish-model) | Watchlist | Recheck: last commit Dec 5. Still no outcome evidence |
+| 2026-12-05 | plannotator (backnotprop/plannotator) | Watchlist | Recheck: last commit Dec 5. Still no outcome evidence |
+| 2026-12-05 | open-code-review (alibaba/open-code-review) | Watchlist | Recheck: 58,347 stars, last commit Dec 4. Still needs a read before a stronger call |
+| 2026-12-05 | astryx (meta/astryx) | Watchlist | Recheck: last commit Dec 5. Component library, not a skill |
+| 2026-12-05 | billion-context (ranxianglei/billion-context) | Watchlist | Recheck: last commit Dec 5. Overlaps slot 17, low priority |
+
 ## Evaluated, did not make the Top 20
 
 | Date evaluated | Skill | Verdict | Reason |
