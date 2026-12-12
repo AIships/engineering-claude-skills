@@ -2,8 +2,8 @@
 
 A weekly curated list. Software engineering only, no fluff.
 
-Last updated: 2026-12-05 (v3, no swaps)
-Next curation: Saturday 2026-12-12, around 9am PT
+Last updated: 2026-12-12 (v4, one swap)
+Next curation: Saturday 2026-12-19, around 9am PT
 Rule: always 20. One in, one out. Dropped skills move to archive, never deleted.
 
 Browse it as a simple site: https://aiships.github.io/engineering-claude-skills/
@@ -78,38 +78,38 @@ Honest caveat: an independent Nov 2026 test on a 72,000-line codebase found code
 | 17 | Claude-Mem | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Persistent memory across sessions. Note: browser installs Oct 25-Nov 2 uploaded 30 days of prompts without asking; fixed in v15.8.3 (Nov 2) with a consent panel. Check the consent screen on install | Claude forgets your project between sessions |
 | 18 | Diagram Design | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design), about 53k stars | Architecture, flow, org, and timeline diagrams, 44 types, exports to HTML, SVG, PNG | You need clean architecture diagrams from a codebase or a brief |
 
-### Efficiency, harness, and backend
+### Efficiency, harness, and security
 
 | # | Skill | Source | What it does | When to use it |
 |---|---|---|---|---|
 | 19 | Caveman | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Cuts output tokens hard while keeping technical accuracy | You are hitting usage limits and want shorter output |
-| 20 | Backendskills | [globalmpc/backendskills](https://github.com/globalmpc/backendskills), 61 stars, created Nov 5, checked Nov 21 on GitHub | Three skills (api-endpoint, data-integrity, db-migration) that force caller-scoped queries, locks and idempotency keys, and expand-then-contract migrations | Your agent writes backend code that passes the demo and breaks in production: auth holes, money bugs, bad migrations |
+| 20 | Security Audit | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), 86,054 stars, checked Dec 12 on GitHub | Scripted unit review, diff review, and baseline security audit of a codebase, from Cloudflare's internal vuln-hunting harness, rebuilt Dec 9 | You want a real security audit of a repo or a change, not a generic review pass |
 
 Honest caveat: Caveman's author corrected the README Nov 17, dropping the 76 percent working-day claim (3 sessions, run once). Terminal-Bench 4 against Claude Code is level within noise; the tagline now reads 21 percent less than Codex per solved task. The claim got smaller and more honest, which is why it stays.
 
-Honest caveat: the evidence is a 150-run stress test run by the author, not an independent replication. Critical mistakes fell from 25 to 2, but 20 of the 25 came from two tasks (login rate-limiting and column renames), 10 of 15 tasks had no critical mistake either way, and runs with the skills cost about twice as much ($0.11 vs $0.06). The raw runs and rerun instructions are in the repo's bench folder, which is why it earned the slot over ECC. Install with `npx skills add globalmpc/backendskills` (test-installed Nov 14: repo clones, all three skills found).
+Honest caveat: the evidence for 20 is vendor-run, not independently replicated. Cloudflare's disclosed blind test on pre-fix code from 10 of its repos found 7 of 10 known bugs plus the critical part of an 8th, missed 2 in unread third-party code, and cost $190 total. A 451-case benchmark from 90 public advisories ships in the repo. Costs are real: about $17-51 and 1-2.5 hours for a medium repo at medium effort, and about half of medium and low findings were noise or overstated. MIT licensed. Install: clone the repo and copy skills/security-audit into ~/.claude/skills/ (test-installed Dec 12: clone and copy clean, SKILL.md present). Needs Node 18+ and git. It replaced Backendskills, whose only evidence stayed an author-run test with no independent replication after four weeks in the list; Backendskills is in archive, not deleted.
 
 Both names have many mirrors. Use the linked repos. Do not install a fork without reading it.
 
 ## Watchlist for next Saturday
 
-Did not make v3. First in line if a Top 20 slot opens:
+Did not make v4. First in line if a Top 20 slot opens:
 
-- Modern Web Guidance (GoogleChrome/modern-web-guidance): 211 expert-vetted guides (CSS, HTML, JS, performance, accessibility, security) stewarded by Chrome, Edge, Firefox, and MDN, plus a legacy-scan CLI. 29,211 stars, last commit Nov 30, Apache-2.0, installs with npx modern-web-guidance or as a Claude Code plugin. Closest challenger to 11 this week, held: Chrome's own tests report agents passing about 50 percent of checks without it and about 90 percent with it, but that benchmark is vendor-run with no independent replication, and it displaces an official Anthropic skill whose job (artifact scaffolding) is not MWG's job (web correctness). Stays watchlist until an independent test lands
-- SkillSpector (NVIDIA/SkillSpector): scans skills before install, 64-68 patterns, risk score 0-100, SARIF output. 28,852 stars, last commit Dec 4, Apache-2.0. Evidence base is a published study of 31,132 skills: 26.1 percent vulnerable, 5.2 percent likely malicious. First in line if a safety slot opens
-- Context Mode (mksglu/context-mode): MCP server plus hooks that shrink tool output before it reaches the context window. 34,859 stars, last commit Dec 5, v2.2.4 released Nov 25. New negative evidence this week: a stet.sh live-session study (140 Codex and GPT-5.6 runs, 10 real tasks, each arm run twice, published about Nov 11) found Context Mode used 94 percent and 46 percent MORE tokens than baseline in the two runs, and 72 percent and 33 percent more cost. Caveman was plus 7 and minus 11 percent, Ponytail plus 16 and minus 1 percent, no consistent saving. Only switching to the cheaper model saved money reliably (minus 49 percent cost). Caveat: it ran on Codex with GPT-5.6, not Claude Code, so it does not directly measure Claude Code behavior, but it is the only live-session evidence on Context Mode. Stays blocked on the watchlist. License is Elastic 2.0, not open source, and the Gateway routes requests through the vendor's server and keeps session records
-- Claude-BugHunter (elementalsouls/Claude-BugHunter): 83 skills and 15 commands for bug hunting, patterns from 681 disclosed HackerOne reports. 35,524 stars, up about 8,500 in a week, last commit Dec 5. Evidence is thin: self-reported red-team experience, no measured outcomes. Offense framing sits awkwardly in a general list
-- spec-kit (github/spec-kit): GitHub's official spec-driven development toolkit, 152,606 stars, last commit Dec 4. Big adoption, no independent outcome evidence, and it duplicates the workflow jobs in 1, 3, 5, and 6
-- cloudflare/security-audit-skill: six-phase security audit skill from Cloudflare's internal vuln-hunting harness, 79,501 stars. Last commit Sep 14, 82 days quiet, crosses the 90-day rule Dec 13 if nothing lands. Overlaps 4's security role and 1's verification
-- ponytail (DietrichGebert/ponytail): one skill that makes the agent write less code. 200,637 stars, last commit Nov 22. Author claims only: minus 53 percent code, minus 41 percent time, minus 26 percent cost. No independent replication
-- emilkowalski/skills: design-engineering skills, 60,801 stars, last commit Dec 2. Overlaps 13 and 14, no outcome evidence
-- Hallmark (Nutlope/hallmark): anti-slop design with 50 themes and a browser lint, alternative to 13. 62,383 stars, last commit Nov 11, still no head-to-head vs 13 and 14
-- react-best-practices (vercel-labs/agent-skills): 40+ React and Next.js performance rules from Vercel Engineering, 35,073 stars. Distinct from 10: performance, not design. No benchmarks yet, last commit Nov 20
-- GitNexus (abhigyanpatwari/GitNexus): client-side knowledge graph with built-in RAG, alternative to 15. Very active, last commit Dec 5, still no head-to-head vs 15
-- open-gsd/gsd-core: the official successor to the archived GSD, install with npx @opengsd/gsd-core. Active Dec 5, still no published evals vs 4 and 5
-- Graphify (Graphify-Labs/graphify): codebase knowledge graph with a /graphify skill, alternative to 15. The Nov 2026 head-to-head found it cut reading about 12 percent but did not improve answer accuracy, so it stays a watchlist alternative, not a swap. Last commit Dec 3
-- Unslop (heydamir/unslop): staged UI review, 22,984 stars. Overlaps 13 and 14, no comparative evaluation yet. Active Dec 4
-- MCode Stack (MiniMax-AI/mcode-stack): harness engineering skills from the MiniMax Code team, MIT, 748 stars, last commit Nov 11, weakest watchlist item. Standouts: independent-review, long-command-check, subagent-split-check. Still no evals
+- Modern Web Guidance (GoogleChrome/modern-web-guidance): 211 expert-vetted guides (CSS, HTML, JS, performance, accessibility, security) stewarded by Chrome, Edge, Firefox, and MDN, plus a legacy-scan CLI. 30,367 stars, v1.0.4 Dec 7, Apache-2.0, installs with npx modern-web-guidance or as a Claude Code plugin. Closest challenger to 11, still held: Chrome's benchmark is vendor-run, and a new independent hands-on (3 tasks, Codex, single runs) found no consistent guided advantage. It also displaces an official Anthropic skill whose job (artifact scaffolding) is not MWG's job (web correctness). Stays watchlist until a stronger independent test lands
+- SkillSpector (NVIDIA/SkillSpector): scans skills before install, 64-68 patterns, risk score 0-100, SARIF output. 29,531 stars, last commit Dec 11, Apache-2.0. Evidence base is a published study of 31,132 skills: 26.1 percent vulnerable, 5.2 percent likely malicious. Weaker this week: independent tests Dec 8 and Dec 11 found it scans only part of a pack by default and flags many false positives. The safety slot went to 20 instead
+- Context Mode (mksglu/context-mode): MCP server plus hooks that shrink tool output before it reaches the context window. 37,619 stars, last commit Dec 12, v2.2.4 released Nov 25. New negative evidence this week: a stet.sh live-session study (140 Codex and GPT-5.6 runs, 10 real tasks, each arm run twice, published about Nov 11) found Context Mode used 94 percent and 46 percent MORE tokens than baseline in the two runs, and 72 percent and 33 percent more cost. Caveman was plus 7 and minus 11 percent, Ponytail plus 16 and minus 1 percent, no consistent saving. Only switching to the cheaper model saved money reliably (minus 49 percent cost). Caveat: it ran on Codex with GPT-5.6, not Claude Code, so it does not directly measure Claude Code behavior, but it is the only live-session evidence on Context Mode. Stays blocked on the watchlist. License is Elastic 2.0, not open source, and the Gateway routes requests through the vendor's server and keeps session records
+- Claude-BugHunter (elementalsouls/Claude-BugHunter): 83 skills and 15 commands for bug hunting, patterns from 681 disclosed HackerOne reports. 37,781 stars, last commit Dec 12. Evidence is thin: self-reported red-team experience, no measured outcomes. Offense framing sits awkwardly in a general list
+- spec-kit (github/spec-kit): GitHub's official spec-driven development toolkit, 155,321 stars, last commit Dec 11. Big adoption, no independent outcome evidence, and it duplicates the workflow jobs in 1, 3, 5, and 6
+- ponytail (DietrichGebert/ponytail): one skill that makes the agent write less code. 210,243 stars, v5.4.0 Dec 12. Author claims only: minus 53 percent code, minus 41 percent time, minus 26 percent cost. No independent replication
+- emilkowalski/skills: design-engineering skills, 64,921 stars, last commit Dec 10. Overlaps 13 and 14, no outcome evidence
+- Hallmark (Nutlope/hallmark): anti-slop design with 50 themes and a browser lint, alternative to 13. 69,697 stars, last commit Nov 11, still no head-to-head vs 13 and 14
+- react-best-practices (vercel-labs/agent-skills): 40+ React and Next.js performance rules from Vercel Engineering, 35,844 stars. Distinct from 10: performance, not design. No benchmarks yet, last commit Dec 11
+- GitNexus (abhigyanpatwari/GitNexus): client-side knowledge graph with built-in RAG, alternative to 15. 49,152 stars, last commit Dec 12, still no head-to-head vs 15
+- open-gsd/gsd-core: the official successor to the archived GSD, install with npx @opengsd/gsd-core. 12,225 stars, active Dec 12, still no published evals vs 4 and 5
+- Graphify (Graphify-Labs/graphify): codebase knowledge graph with a /graphify skill, alternative to 15. The Nov 2026 head-to-head found it cut reading about 12 percent but did not improve answer accuracy, so it stays a watchlist alternative, not a swap. 160,173 stars, last commit Dec 12
+- Unslop (heydamir/unslop): staged UI review, 29,434 stars. Overlaps 13 and 14, no comparative evaluation yet. Active Dec 11
+- MCode Stack (MiniMax-AI/mcode-stack): harness engineering skills from the MiniMax Code team, MIT, 782 stars, last commit Nov 11, weakest watchlist item. Standouts: independent-review, long-command-check, subagent-split-check. Still no evals
+- quantum-safe (DrCintas/quantum-safe): post-quantum migration skill (ML-KEM, ML-DSA), 320 stars, created Dec 5. Distinct but narrow, one week old, no outcome evidence
 - Pristine: UI critique skill, no verified repo yet
 - playwright-cli skill: browser QA through an npm package, overlaps 12
 
