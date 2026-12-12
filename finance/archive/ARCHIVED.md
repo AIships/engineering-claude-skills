@@ -2,6 +2,24 @@
 
 Nothing here is deleted. Every candidate gets an entry, in or out, with a date and a reason. The only things that skip the archive are trash: dead repos with no README, broken installs, spam, duplicates with nothing new. About 35 trash repos were dropped without entries on day one (zero-star one-offs, a repo that now 404s, NFT and prediction-market bots, marketing clones).
 
+## Evaluated 2026-12-12, did not make the Top 20
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-12 | UZI-Skill (wbh604/UZI-Skill) | Watchlist | About 7.7k stars, MIT, last push about Nov 29. 22-dimension reports, 66 investor personas, DCF/comps/LBO, A-share/HK/US, mostly Chinese. Overlaps 9 and 4, no performance record, one scanner flagged it dangerous with 168 findings and the author claims false positives, unresolved. Needs direct code read and test-install; index data only this week |
+| 2026-12-12 | AlphaGBM Skills (AlphaGBM/skills) | Watchlist | About 3.4k stars, MIT, last commit Nov 28. 28-29 stock and options skills, honest labeling (scores are not win rates). Vendor front door: live data needs an API key and consumes account quota. Overlaps 7 and 4, no performance record |
+| 2026-12-12 | quant-trading-math (51bodila/quant-trading-math) | Watchlist | Created Dec 9, about 3.6k stars and 813 forks in 3 days, 5 commits, MIT. Deterministic math functions with a SKILL.md and MCP server, paper-first framing, distinct job. Three days old is viral, not adoption. Revisit in 2-3 weeks, verify tests pass |
+| 2026-12-12 | quant-strategies (Carm1ne6/quant-strategies) | Rejected | 10 stars. Headline feature is an agent that works the desk alone up to 24 hours headless. Autonomous-desk framing plus zero adoption, no evidence |
+| 2026-12-12 | claude-code-skills (Ricko12vPL/claude-code-skills) | Rejected | 12 stars. Quant skills mixed with exec-desk and general engineering skills, scope bleed, license unverified, tiny adoption |
+| 2026-12-12 | risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents) | Watchlist | Recheck: last push Dec 4, about 550 stars, no SKILL.md found in indexes checked Dec 12. Direct tree check blocked by a GitHub 429 this run, so this is no change found, not proof. Still first in line if it ships a native skill |
+| 2026-12-12 | global-stock-data (simonlin1212/global-stock-data) | Watchlist | Recheck: no news, last commit Nov 2, 40 days quiet. Same author as 6, heavy overlap |
+| 2026-12-12 | Fadacai Portfolio (PatrickSUDO/fadacai-portfolio) | Watchlist | Recheck: no news found, last known Nov 30. Still a personal system with auto-exec |
+| 2026-12-12 | Alpha Skills (mphinance/alpha-skills) | Watchlist | Recheck: no news found, last known Nov 12. Still thin and unproven |
+| 2026-12-12 | Oddly (KorroAi/oddly) | Watchlist | Recheck: quiet since Oct 10, 63 days. Crosses the 90-day rule Jan 8, 2027, then leaves the watchlist |
+| 2026-12-12 | Kansoku (kansoku-trade/kansoku) | Watchlist | Recheck: no news found. Still a Mac stock app, not a skill pack |
+| 2026-12-12 | MAIA Skill (Hainrixz/maia-skill) | Watchlist | Recheck: no news found, last commit Oct 25. Crosses 90 days Jan 23, 2027 on that date |
+| 2026-12-12 | Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md) | Watchlist | Recheck: no news found, last commit Oct 14. Crosses 90 days Jan 12, 2027 on that date |
+
 ## Dropped from watchlist 2026-12-05
 
 | Date dropped | Skill | Reason |
