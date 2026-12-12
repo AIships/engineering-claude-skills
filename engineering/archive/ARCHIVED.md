@@ -4,6 +4,39 @@ Nothing here is deleted. A skill moves here when it leaves the Top 20, and every
 
 The only things that skip the archive are trash: dead repos with no README, broken installs that cannot be fixed, spam, or duplicates with nothing new. Those are not worth the bytes.
 
+## Dropped 2026-12-12
+
+| Date dropped | Skill | Replaced by | Reason |
+|---|---|---|---|
+| 2026-12-12 | Backendskills (globalmpc/backendskills) | Security Audit (cloudflare/security-audit-skill) | 65 stars, last commit Nov 18, inside the 90-day rule but weakest entry on merit. Only evidence is the author-run 150-run stress test, effect concentrated in 2 of 15 tasks, about 2x cost, no independent replication after four weeks in the list. Cloudflare's disclosed blind test and shipped 451-case benchmark are stronger outcome evidence, and a dedicated security audit is a distinct job |
+
+## Evaluated 2026-12-12
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-12 | Security Audit (cloudflare/security-audit-skill) | In | Took slot 20 from Backendskills. Rebuilt and relaunched Dec 9, 86,054 stars, MIT, test-installed Dec 12 (clone and copy clean, SKILL.md present). Vendor blind test found 7 of 10 known bugs plus part of an 8th, 451-case benchmark ships in repo, costs and noise disclosed. Not independently replicated |
+| 2026-12-12 | Modern Web Guidance (GoogleChrome/modern-web-guidance) | Watchlist | Recheck: 30,367 stars, v1.0.4 Dec 7. New independent hands-on (3 tasks, Codex, single runs) found no consistent guided advantage, cutting against the vendor benchmark. Still held |
+| 2026-12-12 | SkillSpector (NVIDIA/SkillSpector) | Watchlist | Recheck: 29,531 stars, last commit Dec 11. Independent tests Dec 8 and Dec 11: partial scans by default, many false positives. Safety slot went to cloudflare/security-audit-skill |
+| 2026-12-12 | Context Mode (mksglu/context-mode) | Watchlist | Recheck: 37,619 stars, last commit Dec 12. Still blocked by the stet.sh live-session evidence |
+| 2026-12-12 | Claude-BugHunter (elementalsouls/Claude-BugHunter) | Watchlist | Recheck: 37,781 stars, last commit Dec 12. Still zero measured outcomes |
+| 2026-12-12 | spec-kit (github/spec-kit) | Watchlist | Recheck: 155,321 stars, last commit Dec 11. Still duplicates 1, 3, 5, and 6, no outcome evidence |
+| 2026-12-12 | ponytail (DietrichGebert/ponytail) | Watchlist | Recheck: 210,243 stars, v5.4.0 Dec 12. Still author claims only, no consistent saving in stet.sh |
+| 2026-12-12 | emilkowalski/skills | Watchlist | Recheck: 64,921 stars, last commit Dec 10. Overlaps 13 and 14, no outcome evidence |
+| 2026-12-12 | Hallmark (Nutlope/hallmark) | Watchlist | Recheck: 69,697 stars, last commit Nov 11. Still no head-to-head vs 13 and 14 |
+| 2026-12-12 | react-best-practices (vercel-labs/agent-skills) | Watchlist | Recheck: 35,844 stars, last commit Dec 11. Still no benchmarks |
+| 2026-12-12 | GitNexus (abhigyanpatwari/GitNexus) | Watchlist | Recheck: 49,152 stars, last commit Dec 12. Still no head-to-head vs 15 |
+| 2026-12-12 | open-gsd/gsd-core | Watchlist | Recheck: 12,225 stars, last commit Dec 12. Still no published evals vs 4 and 5 |
+| 2026-12-12 | Graphify (Graphify-Labs/graphify) | Watchlist | Recheck: 160,173 stars, last commit Dec 12. Known result stands (12 percent reading cut, no accuracy gain) |
+| 2026-12-12 | Unslop (heydamir/unslop) | Watchlist | Recheck: 29,434 stars, last commit Dec 11. Still no comparative evaluation vs 13 and 14 |
+| 2026-12-12 | MCode Stack (MiniMax-AI/mcode-stack) | Watchlist | Recheck: 782 stars, last commit Nov 11. Still no published evals, weakest watchlist item |
+| 2026-12-12 | khazix-skills (KKKKhazix/khazix-skills) | Rejected | 23,651 stars, last commit Dec 9. Mostly non-engineering (AI news, writer voice, disk cleanup, research reports); engineering parts overlap 1 and 6. No outcome evidence |
+| 2026-12-12 | quantum-safe (DrCintas/quantum-safe) | Watchlist | 320 stars, created Dec 5. Post-quantum migration skill, distinct but narrow, one week old, no outcome evidence |
+| 2026-12-12 | icon-design (Jaksenc/icon-design) | Rejected | 591 stars, created Dec 9. Icon design, overlaps 10, 13, and 14, no evidence |
+| 2026-12-12 | cocomem (cocoindex-io/cocomem) | Rejected | 20 stars, created Dec 7. Memory tool, overlaps 17, bench folder but no published results |
+| 2026-12-12 | alirezarezvani/claude-skills | Rejected | 31,194 stars. Catalog of about 410 skills, not a skill. Same call as wshobson/agents |
+| 2026-12-12 | agent-browser (vercel-labs/agent-browser) | Rejected | 56,162 stars, last commit Dec 12. Browser automation CLI, tool first, overlaps 12 |
+| 2026-12-12 | dedene/skills | Rejected | 15 stars. Personal collection, overlaps 1, 2, and 13, no outcome evidence |
+
 ## Evaluated 2026-12-05, did not make the Top 20
 
 | Date evaluated | Skill | Verdict | Reason |
