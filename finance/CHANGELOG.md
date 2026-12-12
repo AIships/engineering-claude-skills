@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-12, v1, no swaps
+
+- No swaps, slot 20 stays open on purpose. Nothing crossed the 90-day rule and no entry gained a verified performance record. That sentence is still true for the whole list.
+- Rechecked direct: anthropics/financial-services last commit Nov 30, nothing since Dec 5, no breaking change. tradermonty/claude-trading-skills active Dec 12, about 10.7k stars, up from 9,722 Dec 5. staskh/trading_skills shipped a portfolio-detail feature Dec 7. a-stock-data still v3.10.5 Nov 28. OpenMobius still Nov 12. Portfolio123 still Oct 31.
+- Quiet flags, in order: Serenity Stock Choke 67 days (Oct 6, crosses Jan 4, 2027), Trader Skill 59 days (Oct 14, crosses Jan 12), Day Trader Skill 53 days (Oct 20, crosses Jan 18), Finance Skills 48 days (Oct 25, crosses Jan 23). Three of the top 5 are drifting since October while their stars keep growing. Stars are not maintenance.
+- Honest limit: the GitHub connector rate-limited (HTTP 429) partway through this week's batch check, so 9 entries were direct-verified and the rest (AI Berkshire, OpenAccountants, FinLab, Agentii, InvestSkill, Finance Assistant, Stock Skill, Longbridge, Anti-Gambling Trader, Serenity) rest on Dec 5 records plus search indexes, with no breaking or license news found. Absence of news is not verification. Those rows get direct checks first next Saturday.
+- Two missed contenders found and watchlisted, not added: UZI-Skill (wbh604/UZI-Skill, about 7.7k stars) and AlphaGBM/skills (about 3.4k stars). Both overlap existing entries, neither has a verified performance record, and UZI carries an unresolved security-scanner flag. Adding either on index data without a direct read and test-install would break the rules. One genuinely new skill, quant-trading-math (created Dec 9), watchlisted as too young. risk-aware-trading-agents stays first in line and stays blocked: no SKILL.md found, last push Dec 4.
+- New candidates evaluated this week are in archive/ARCHIVED.md.
+
 ## 2026-12-05, v1, no swaps
 
 - No swaps, slot 20 stays open on purpose. All 19 entries rechecked: no breaking changes, no license changes. AI Berkshire active Dec 3 (17,365 stars). tradermonty/claude-trading-skills committed Dec 4, 9,722 stars, up 1,032 in 7 days, #13 on GitHub monthly trending. Day Trader Skill is 46 days quiet and Trader Skill 52 days quiet, same author, both drifting since mid-October. Serenity Stock Choke is 60 days quiet, no commit since Oct 6; it is the drop candidate for January if it stays quiet past Jan 4, 2027. Oddly is 56 days quiet, crosses the 90-day rule Jan 8, 2027. No entry has a verified performance record; nothing this week changes that.
