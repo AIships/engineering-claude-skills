@@ -2,6 +2,30 @@
 
 Nothing here is deleted. Every candidate gets an entry, in or out, with a date and a reason. The only things that skip the archive are trash: dead repos with no README, broken installs, spam, duplicates with nothing new. About 35 trash repos were dropped without entries on day one (zero-star one-offs, a repo that now 404s, NFT and prediction-market bots, marketing clones).
 
+## Evaluated 2026-12-19, did not make the Top 20
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-19 | risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents) | Watchlist | Recheck: active Dec 17, 570 stars. Root listing checked direct: no SKILL.md, no skills/ directory. Still a pip package and MCP server, still first in line if it ships a native skill |
+| 2026-12-19 | UZI-Skill (wbh604/UZI-Skill) | Watchlist | Recheck: 7,848 stars, last commit Dec 11. Scanner flag (168 findings, author claims false positives) still unresolved, no code read done. Overlaps 9 and 4, no performance record |
+| 2026-12-19 | AlphaGBM Skills (AlphaGBM/skills) | Watchlist | Recheck: 3,456 stars, active Dec 19. Still vendor front door, API key and quota, overlaps 7 and 4, no performance record |
+| 2026-12-19 | quant-trading-math (51bodila/quant-trading-math) | Watchlist | Recheck: 4,105 stars, last commit Dec 10, 10 days old. Distinct job, still too young. Revisit late Dec or early Jan, verify tests then |
+| 2026-12-19 | global-stock-data (simonlin1212/global-stock-data) | Watchlist | Recheck: revived, v2.4.0 Dec 14, 2,090 stars. Same author and data-layer job as 6, but now the strongest ready alternate if a January drop needs a fill |
+| 2026-12-19 | Kansoku (kansoku-trade/kansoku) | Watchlist | Recheck: 341 stars, last commit Nov 16. Still a Mac stock app, not a skill pack |
+| 2026-12-19 | MAIA Skill (soyenriquerocha/maia-skill) | Watchlist | Recheck: owner renamed from Hainrixz, Dec 10 commit is the rename chore only, substantive work still June. Effectively stale, rename does not reset the clock |
+| 2026-12-19 | Fadacai Portfolio (PatrickSUDO/fadacai-portfolio) | Watchlist | Recheck: 147 stars, Dec 17 commit is 16 auto-exec safety fixes. Automatic order placement confirmed live and central. Stays out until it ships without auto-exec |
+| 2026-12-19 | Alpha Skills (mphinance/alpha-skills) | Watchlist | Recheck: 37 stars, last commit Nov 12, 37 days quiet. Still thin and unproven |
+| 2026-12-19 | Oddly (KorroAi/oddly) | Watchlist | Recheck: 18 stars, quiet since Oct 10, 70 days. Crosses the 90-day rule Jan 8, 2027, then leaves the watchlist |
+| 2026-12-19 | Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md) | Watchlist | Recheck: 68 stars, quiet since Oct 14, 66 days. Crosses 90 days Jan 12, 2027 |
+| 2026-12-19 | alva-ai/skills | Watchlist | 47 stars, active Dec 17, release v1.59.1. Signs the agent into the Alva platform, 250+ data sources, cloud backtesting, connected accounts. Vendor front door, far less adoption than AlphaGBM or Longbridge, no performance record |
+| 2026-12-19 | GAJETOso/financeskills | Watchlist | 55 stars, active Dec 18. Personal finance skills with evals folders, the emptiest lane on the list. New, mixed scope, license and install not direct-verified, no outcome evidence. Revisit in January |
+| 2026-12-19 | ai-trading-agent (zeeekh35k/ai-trading-agent) | Rejected | 196 stars, last commit is a daily dashboard bot. Derivative work per its own NOTICE, pip package plus MCP server, not a native skill, no disclosed edge evidence |
+| 2026-12-19 | serenity-skill (muxuuu/serenity-skill) | Rejected | 4,222 stars, MIT, last commit Oct 11, 69 days quiet. Same Serenity method as 18 with far more stars, but duplicates an existing entry and crosses 90 days Jan 9, 2027 itself. Not a clean January replacement |
+| 2026-12-19 | Indian-Trader-Skill (amitshq/Indian-Trader-Skill) | Rejected | 0 stars, last commit Oct 20. Distinct NSE lane, zero adoption, personal project shape |
+| 2026-12-19 | options-trader (Kabilesh-T/options-trader) | Rejected | 0 stars, active Dec 18. One person's IBKR paper options playbook. Paper-first is good, personal system with no adoption is not a list entry |
+| 2026-12-19 | skill-financial-analyst (geogons/skill-financial-analyst) | Rejected | 62 stars, last commit Mar 3, 2026. Stale, subjective scoring, buy/sell ratings with price targets, unbacktested. Fails maintained rule |
+| 2026-12-19 | investment-management (broomva/skills) | Rejected | Recheck of Nov 21 rejection: now executes trades via Alpaca, Coinbase, and Polymarket with broker keys. 9 stars. Execution plus crypto plus prediction markets keeps it out |
+
 ## Evaluated 2026-12-12, did not make the Top 20
 
 | Date evaluated | Skill | Verdict | Reason |
