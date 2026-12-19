@@ -4,6 +4,44 @@ Nothing here is deleted. A skill moves here when it leaves the Top 20, and every
 
 The only things that skip the archive are trash: dead repos with no README, broken installs that cannot be fixed, spam, or duplicates with nothing new. Those are not worth the bytes.
 
+## Dropped 2026-12-19
+
+| Date dropped | Skill | Replaced by | Reason |
+|---|---|---|---|
+| 2026-12-19 | Caveman (JuliusBrussee/caveman) | Ponytail (DietrichGebert/ponytail) | 127,615 stars, last commit Dec 8, maintained, but evidence stayed weak: author corrected the 76 percent claim Nov 17, Terminal-Bench 4 level within noise, stet.sh no consistent saving. Ponytail now has an independent 480-session replication for the same efficiency job |
+
+## Evaluated 2026-12-19
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-19 | Ponytail (DietrichGebert/ponytail) | In | Took slot 19 from Caveman. Upstash replication, 480 Claude Code sessions, Opus 5.5, shell on: 56 percent less code, 42 percent less time, 31 percent lower cost on author's 39 tasks, pass 133/135 vs 134/135; 9 unseen tasks 34 percent less code, 495/495 tests both ways. One model, open-task gains judged by a model, cost flat on small tasks. 216,459 stars, MIT, test-installed Dec 19 |
+| 2026-12-19 | Modern Web Guidance (GoogleChrome/modern-web-guidance) | Watchlist | Recheck: 31,188 stars, v1.0.5 Dec 14. Second independent test with no guided advantage (about Dec 17, Claude alone 97 percent vs guided 94 percent, single run). Still held |
+| 2026-12-19 | SkillSpector (NVIDIA/SkillSpector) | Watchlist | Recheck: 30,055 stars, last commit Dec 18. Small Dec 18 test caught 5 of 5 planted malicious, marked incomplete. Does not erase partial-scan and false-positive findings |
+| 2026-12-19 | Context Mode (mksglu/context-mode) | Watchlist | Recheck: 42,781 stars, last commit Dec 19. No new outcome evidence, still blocked by stet.sh |
+| 2026-12-19 | Claude-BugHunter (elementalsouls/Claude-BugHunter) | Watchlist | Recheck: 39,642 stars, last commit Dec 19. Still zero measured outcomes |
+| 2026-12-19 | spec-kit (github/spec-kit) | Watchlist | Recheck: 156,266 stars, last commit Dec 17. Still duplicates 1, 3, 5, and 6, no outcome evidence |
+| 2026-12-19 | emilkowalski/skills | Watchlist | Recheck: 66,782 stars, last commit Dec 17. Overlaps 13 and 14, no outcome evidence |
+| 2026-12-19 | Hallmark (Nutlope/hallmark) | Watchlist | Recheck: 71,434 stars, last commit Nov 11, 38 days quiet. Still no head-to-head vs 13 and 14 |
+| 2026-12-19 | react-best-practices (vercel-labs/agent-skills) | Watchlist | Recheck: 36,113 stars, last commit Dec 11. Still no benchmarks |
+| 2026-12-19 | GitNexus (abhigyanpatwari/GitNexus) | Watchlist | Recheck: 49,229 stars, last commit Dec 19. Blind test won 2 of 10 judgements vs plain Claude. Weaker |
+| 2026-12-19 | open-gsd/gsd-core | Watchlist | Recheck: 12,411 stars, last commit Dec 19. Still no published evals vs 4 and 5 |
+| 2026-12-19 | Graphify (Graphify-Labs/graphify) | Watchlist | Recheck: 162,713 stars, last commit Dec 18. Vendor benchmark numbers are its own, known Nov result stands |
+| 2026-12-19 | Unslop (heydamir/unslop) | Watchlist | Recheck: 31,854 stars, last commit Dec 18. Still no comparative evaluation vs 13 and 14 |
+| 2026-12-19 | MCode Stack (MiniMax-AI/mcode-stack) | Watchlist | Recheck: 790 stars, last commit Nov 11, 38 days quiet. Still no published evals, weakest watchlist item |
+| 2026-12-19 | quantum-safe (DrCintas/quantum-safe) | Watchlist | Recheck: 331 stars, last commit Dec 7. Still narrow, no outcome evidence |
+| 2026-12-19 | Archify (tt-a1i/archify) | Watchlist | 112,324 stars, Apache-2.0, active Dec 19. Interactive architecture diagrams from typed JSON, first challenger to 18. Was missing from this archive entirely, our gap. No head-to-head vs 18, no outcome benchmark |
+| 2026-12-19 | Trail of Bits skills (trailofbits/skills) | Watchlist | 9,045 stars, CC-BY-SA-4.0, active Dec 17. Security plugin marketplace. Overlaps 20, no detection benchmark published |
+| 2026-12-19 | Stitch skills (google-labs-code/stitch-skills) | Watchlist | 18,481 stars, Apache-2.0, active Dec 16. Design-to-code, overlaps 10, 13, and 14, no outcome evidence |
+| 2026-12-19 | i-have-adhd (ayghri/i-have-adhd) | Watchlist | 67,112 stars, MIT, active Dec 10. Output style skill, overlaps 19, no outcome evidence |
+| 2026-12-19 | Sentry skills (getsentry/skills) | Watchlist | 1,260 stars, Apache-2.0, active Dec 17. Skill scanner, checklist scores only, overlaps SkillSpector |
+| 2026-12-19 | autoharness (tigerless-labs/autoharness) | Rejected | 8,607 stars, MIT. Self-learning harness layer, vague job, overlaps 1 and 17, no outcome evidence |
+| 2026-12-19 | terminal-browser (zenbu-labs/terminal-browser) | Rejected | 5,444 stars, MIT. Browser in the terminal, tool first, overlaps 12 |
+| 2026-12-19 | icm-architect (RinDig/icm-architect) | Rejected | 13,555 stars but last push Oct 24, 56 days quiet. No outcome evidence |
+| 2026-12-19 | Laravel skills (Mu7ic/laravel-claude-skills) | Rejected | Seven Laravel and Postgres review skills, single-stack narrow, no outcome evidence |
+| 2026-12-19 | gamedev-craft (ndragun92/gamedev-craft) | Rejected | Created Dec 17, 202 stars. Game dev niche, out of general engineering scope |
+| 2026-12-19 | ECC (affaan-m/ECC) | Rejected | Recheck: 324,998 stars, active Dec 19, still no published outcome evidence. Stays dropped |
+| 2026-12-19 | Taste Skill (Leonxlnx/taste-skill) | Rejected | Recheck: 131,286 stars, active Dec 19, still no new head-to-head since ranking last in the Oct blind test. Stays dropped |
+
 ## Dropped 2026-12-12
 
 | Date dropped | Skill | Replaced by | Reason |
