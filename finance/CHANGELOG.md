@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-19, v1, no swaps
+
+- No swaps, slot 20 stays open on purpose. Nothing crossed the 90-day rule, no entry broke, and no entry gained a verified performance record. That sentence is still true for the whole list.
+- Last week's gap is closed: all 19 entries and all 11 watchlist repos direct-verified this run, no rate limit. The 10 left unverified Dec 12: AI Berkshire active Dec 18 (17,510 stars), OpenAccountants Dec 18 (568, withdrawing unsupported outcomes, the honesty behavior this ranking rewards), FinLab Dec 18 (430), Agentii Dec 9 (217, citation-gate hardening), InvestSkill Nov 15 (305, site and blog commits only, 34 days quiet on substance), Finance Assistant Dec 2 v4.4.1 trust fixes (57), Stock Skill Dec 3, 6.1.0 with eval reruns (115), Longbridge Dec 10 (80, plus a Dec 4 two-step order gate), Anti-Gambling Nov 2 (1,195, 47 days quiet), Serenity Oct 6 (541, 74 days quiet).
+- Rest: tradermonty committed today Dec 19, 11,096 stars, most active large entry. A-Stock Data v3.11.2 Dec 18, 12,617 stars. anthropics/financial-services still Nov 30. No breaking or license-change commits seen. License status itself was not direct-verified per repo; FinLab's missing LICENSE and OpenAccountants AGPL stand as recorded.
+- January cliff, the real story: six entries cross the 90-day rule in January 2027 if nobody ships. Serenity Jan 4, Trader Skill Jan 12 (66 days quiet), Day Trader Jan 18 (60 days, stars up to 12,635 anyway), Finance Skills Jan 23 (55 days), Portfolio123 Jan 29 (49 days), Anti-Gambling Jan 31. Serenity's replacement gets decided at the Jan 2 curation, before it crosses.
+- Slot 20 stays open because the candidates still do not clear the bar: risk-aware-trading-agents is active again (Dec 17, 570 stars) but its root listing, checked direct today, still has no SKILL.md and no skills/ directory. UZI (7,848 stars, Dec 11) still carries the unresolved scanner flag. AlphaGBM (3,456, active today) is still a vendor front door. quant-trading-math is 10 days old. global-stock-data revived with v2.4.0 Dec 14 (2,090 stars) and is now the strongest ready alternate for a January drop, but it duplicates slot 6's job today.
+- Watchlist: MAIA's owner renamed to soyenriquerocha, Dec 10 commit is the rename only, substantive work still June. Fadacai's Dec 17 commit is 16 auto-exec safety fixes, automatic order placement confirmed live, stays out. Oddly 70 days quiet, exits Jan 8 if silent. Excel Analyst Pro 66 days, exits Jan 12. Added alva-ai/skills and GAJETOso/financeskills as watchlist. New candidates evaluated this week are in archive/ARCHIVED.md.
+
 ## 2026-12-12, v1, no swaps
 
 - No swaps, slot 20 stays open on purpose. Nothing crossed the 90-day rule and no entry gained a verified performance record. That sentence is still true for the whole list.
