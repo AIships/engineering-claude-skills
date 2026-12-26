@@ -34,7 +34,7 @@
 
 <h1>Claude skills, curated</h1>
 <p class="meta">Two Top 20 lists, ranked by outcomes, not checklists: <a href="#engineering">engineering</a> and <a href="#finance">finance</a>.<br>
-Engineering last updated Dec 19, 2026 (v5, one swap). Finance last updated Dec 19, 2026 (v1, no swaps, 19 of 20 slots filled). Next curation Saturday Dec 26, around 9am PT.<br>
+Engineering last updated Dec 26, 2026 (v5, no swaps). Finance last updated Dec 26, 2026 (v1, no swaps, 19 of 20 slots filled). Next curation Saturday Jan 2, 2027, around 9am PT.<br>
 Rule: max 20 per list. One in, one out. Dropped skills move to archive, never deleted.</p>
 
 <h2 id="engineering">Engineering Top 20</h2>
@@ -150,30 +150,32 @@ Rule: max 20 per list. One in, one out. Dropped skills move to archive, never de
 
 <p class="note">Honest caveat: the evidence is vendor-run, not independently replicated. Cloudflare's disclosed blind test found 7 of 10 known bugs plus the critical part of an 8th, and a 451-case benchmark ships in the repo. Costs are real (about $17-51 and 1-2.5 hours for a medium repo) and about half of medium and low findings were noise or overstated. MIT licensed, test-installed Dec 12. It replaced Backendskills, now in archive.</p>
 
-<p class="note">Both names have many mirrors. Use the linked repos. Do not install a fork without reading it.</p>
+<p class="note">Both names have many mirrors. Use the linked repos. Do not install a fork without reading it. Warning, Dec 26: about 10,000 fake skills.sh skills, including fake mcp-builder and frontend-design copies, circulated Dec 21 with install-time script execution. Install only from the linked owner.</p>
 
 <h2>Watchlist for next Saturday</h2>
 <p>Did not make v5. First in line if a Top 20 slot opens:</p>
 <ul>
-  <li>Modern Web Guidance (GoogleChrome/modern-web-guidance): 211 expert-vetted web guides stewarded by Chrome, Edge, Firefox, and MDN, plus a legacy-scan CLI. 31,188 stars, v1.0.5 Dec 14. Closest challenger to 11, held: Chrome's benchmark is vendor-run and two independent tests in a row found no guided advantage</li>
-  <li>SkillSpector (NVIDIA/SkillSpector): scans skills before install, 64-68 patterns, risk score 0-100, SARIF output. 30,055 stars, last commit Dec 18. Independent tests found partial scans and many false positives; a small Dec 18 test caught 5 of 5 planted malicious skills, marked incomplete</li>
+  <li>Modern Web Guidance (GoogleChrome/modern-web-guidance): 211 expert-vetted web guides stewarded by Chrome, Edge, Firefox, and MDN, plus a legacy-scan CLI. 31,824 stars, v1.0.5 Dec 14, no Dec 21 release. Closest challenger to 11, held: Chrome's benchmark is vendor-run and two independent tests in a row found no guided advantage</li>
+  <li>SkillSpector (NVIDIA/SkillSpector): scans skills before install, 64-68 patterns, risk score 0-100, SARIF output. 30,740 stars, last commit Dec 18. Now closest challenger overall after the Dec 21 fake-skills disclosure. Dec 25 reconstruction test blocked 7 of 7 loader fixtures by exclusion policy, missed the text-only attack. Proof still mixed</li>
   <li>Context Mode (mksglu/context-mode): MCP server plus hooks that shrink tool output before it reaches the context window. 42,781 stars, last commit Dec 19. One independent test (yoDEV, Nov 19) cut a 174 KB log to 6.5 KB with all three failures kept, but it measured plumbing only, no live model session. A stet.sh live-session study found it used more tokens and cost than baseline. License is Elastic 2.0, and the Gateway routes requests through the vendor's server. Stays watchlist, blocked</li>
   <li>Claude-BugHunter (elementalsouls/Claude-BugHunter): 83 bug-hunting skills from 681 HackerOne reports. 39,642 stars, last commit Dec 19. Evidence thin: self-reported red-team experience, no measured outcomes</li>
   <li>spec-kit (github/spec-kit): GitHub's official spec-driven development toolkit, 156,266 stars, last commit Dec 17. No independent outcome evidence, duplicates the workflow jobs in 1, 3, 5, and 6</li>
-  <li>Archify (tt-a1i/archify): interactive architecture diagrams from typed JSON, 112,324 stars, Apache-2.0, active Dec 19. First challenger to 18, no head-to-head yet</li>
+  <li>Archify (tt-a1i/archify): interactive architecture diagrams from typed JSON, 114,343 stars, Apache-2.0, active Dec 26. First challenger to 18, author benchmark Dec 23 did not include slot 18, no head-to-head yet</li>
   <li>Trail of Bits skills (trailofbits/skills): security plugin marketplace, 9,045 stars, CC-BY-SA-4.0. Overlaps 20, no detection benchmark</li>
   <li>emilkowalski/skills: design-engineering skills, 66,782 stars, last commit Dec 17. Overlaps 13 and 14, no outcome evidence</li>
-  <li>Hallmark (Nutlope/hallmark): anti-slop design with 50 themes and a browser lint, alternative to 13. 71,434 stars, last commit Nov 11, 38 days quiet, still no head-to-head vs 13 and 14</li>
+  <li>Hallmark (Nutlope/hallmark): anti-slop design with 50 themes and a browser lint, alternative to 13. 72,882 stars, last commit Nov 11, 45 days quiet, still no head-to-head vs 13 and 14</li>
   <li>react-best-practices (vercel-labs/agent-skills): 40+ React and Next.js performance rules from Vercel Engineering, 36,113 stars. Distinct from 10: performance, not design. No benchmarks yet, last commit Dec 11</li>
   <li>GitNexus (abhigyanpatwari/GitNexus): client-side knowledge graph with built-in RAG, alternative to 15. 49,229 stars, active Dec 19. Blind test won 2 of 10 judgements vs plain Claude</li>
   <li>open-gsd/gsd-core: the official successor to the archived GSD, install with npx @opengsd/gsd-core. 12,411 stars, active Dec 19, still no published evals vs 4 and 5</li>
   <li>Graphify (Graphify-Labs/graphify): codebase knowledge graph with a /graphify skill, alternative to 15. The Nov 2026 head-to-head found it cut reading about 12 percent but did not improve answer accuracy, so it stays a watchlist alternative, not a swap. 162,713 stars, last commit Dec 18</li>
   <li>Unslop (heydamir/unslop): staged UI review, 31,854 stars. Overlaps 13 and 14, no comparative evaluation yet. Active Dec 18</li>
-  <li>MCode Stack (MiniMax-AI/mcode-stack): harness engineering skills from the MiniMax Code team, MIT, 790 stars, last commit Nov 11, 38 days quiet, no published evals</li>
+  <li>MCode Stack (MiniMax-AI/mcode-stack): harness engineering skills from the MiniMax Code team, MIT, 798 stars, last commit Nov 11, 45 days quiet, no published evals. Drops off next week if silent</li>
   <li>quantum-safe (DrCintas/quantum-safe): post-quantum migration skill, 331 stars, created Dec 5, narrow and unproven</li>
   <li>Stitch skills (google-labs-code/stitch-skills): design-to-code, 18,481 stars, overlaps 10, 13, and 14, no outcome evidence</li>
   <li>i-have-adhd (ayghri/i-have-adhd): output style skill, 67,112 stars, overlaps 19, no outcome evidence</li>
   <li>Sentry skills (getsentry/skills): skill scanner, 1,260 stars, checklist scores only</li>
+  <li>claude-lean (JacobTheJacobs/claude-lean): token optimizer, 509 stars, overlaps 19, evidence thin</li>
+  <li>pdd-kit (githubnext/pdd-kit): formal verification kit, 1,117 stars, 0.0.19, no outcome evidence yet</li>
   <li>Pristine: UI critique skill, no verified repo yet</li>
   <li>playwright-cli skill: browser QA through an npm package, overlaps 12</li>
 </ul>
@@ -237,7 +239,7 @@ Rule: max 20 per list. One in, one out. Dropped skills move to archive, never de
 <p>Discipline toolkit: paper broker by default, local trade statistics. Built to stop bad trades, not find more. Traditional Chinese, Taiwan focused.</p></div>
 
 <div class="skill"><p><span class="num">18</span><span class="name"><a href="https://github.com/fadewalk/serenity-stock-choke">Serenity Stock Choke</a></span> (537 stars)</p>
-<p>Screening by the Serenity supply-chain bottleneck theory. One investor's public method, labeled as such, not an endorsement. Flag: 74 days quiet, no commit since Oct 6; it leaves the list if still quiet past Jan 4, 2027. Six finance entries cross the 90-day rule in January if nobody ships.</p></div>
+<p>Screening by the Serenity supply-chain bottleneck theory. One investor's public method, labeled as such, not an endorsement. Flag: 81 days quiet, no commit since Oct 6; it leaves the list if still quiet past Jan 4, 2027. Six finance entries cross the 90-day rule in January if nobody ships.</p></div>
 
 <div class="skill"><p><span class="num">19</span><span class="name"><a href="https://github.com/cmoralesm/P123-Claude-Skill">Portfolio123 Skill</a></span> (23 stars)</p>
 <p>Portfolio123 from an agent: 464 functions, 4,456 factors, checked line by line against the official docs. Needs a paid subscription, weakest adoption on the list.</p></div>
@@ -245,7 +247,7 @@ Rule: max 20 per list. One in, one out. Dropped skills move to archive, never de
 <div class="skill"><p><span class="num">20</span><span class="name">Open</span></p>
 <p>Nothing else passed the bar this week.</p></div>
 
-<p class="note">Finance watchlist: risk-aware-trading-agents (first in line, still no SKILL.md, root checked direct Dec 19), UZI-Skill, AlphaGBM Skills, quant-trading-math, global-stock-data (revived Dec 14, strongest ready alternate for a January drop), Kansoku, MAIA Skill, Fadacai Portfolio, Alpha Skills, Oddly, Excel Analyst Pro, alva-ai/skills, GAJETOso/financeskills. Full evaluation record, including the rejections, in the <a href="https://github.com/AIships/engineering-claude-skills/blob/main/finance/archive/ARCHIVED.md">finance archive</a>.</p>
+<p class="note">Finance watchlist: risk-aware-trading-agents (first in line, still no SKILL.md, checked direct Dec 26), UZI-Skill, AlphaGBM Skills, quant-trading-math (17 days old, quiet since Dec 10), global-stock-data (strongest ready alternate for a January drop), Kansoku, MAIA Skill, Fadacai Portfolio, Alpha Skills, Oddly, Excel Analyst Pro, alva-ai/skills, GAJETOso/financeskills, Canadian Finance Planner. Full evaluation record, including the rejections, in the <a href="https://github.com/AIships/engineering-claude-skills/blob/main/finance/archive/ARCHIVED.md">finance archive</a>.</p>
 
 <footer>
 <p>Curated weekly. Rules in <a href="https://github.com/AIships/engineering-claude-skills/blob/main/CURATION.md">CURATION.md</a>, engineering history in <a href="https://github.com/AIships/engineering-claude-skills/blob/main/engineering/CHANGELOG.md">CHANGELOG.md</a>, finance history in <a href="https://github.com/AIships/engineering-claude-skills/blob/main/finance/CHANGELOG.md">CHANGELOG.md</a>, source at <a href="https://github.com/AIships/engineering-claude-skills">github.com/AIships/engineering-claude-skills</a>.</p>
