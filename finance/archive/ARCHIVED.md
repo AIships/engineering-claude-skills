@@ -2,6 +2,29 @@
 
 Nothing here is deleted. Every candidate gets an entry, in or out, with a date and a reason. The only things that skip the archive are trash: dead repos with no README, broken installs, spam, duplicates with nothing new. About 35 trash repos were dropped without entries on day one (zero-star one-offs, a repo that now 404s, NFT and prediction-market bots, marketing clones).
 
+## Evaluated 2026-12-26, did not make the Top 20
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-26 | risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents) | Watchlist | Recheck: 575 stars, last commit Dec 17. Root listing and code search checked direct: no SKILL.md anywhere. Still blocked, still first in line if it ships a native skill |
+| 2026-12-26 | UZI-Skill (wbh604/UZI-Skill) | Watchlist | Recheck: 7,878 stars, active again Dec 21. Scanner flag still unresolved, overlaps 9 and 4, no performance record |
+| 2026-12-26 | AlphaGBM Skills (AlphaGBM/skills) | Watchlist | Recheck: 3,562 stars, last commit Dec 19. Still vendor front door, overlaps 7 and 4 |
+| 2026-12-26 | quant-trading-math (51bodila/quant-trading-math) | Watchlist | Recheck: 4,183 stars, 17 days old, quiet since Dec 10. 12 test files exist, not run, passing unverified. Revisit early Jan with test run and test-install |
+| 2026-12-26 | global-stock-data (simonlin1212/global-stock-data) | Watchlist | Recheck: 2,126 stars, last commit Dec 14. Still strongest ready alternate for a January drop, still duplicates slot 6 |
+| 2026-12-26 | GAJETOso/financeskills | Watchlist | Recheck: 56 stars, last commit Dec 18. License verified MIT, install files present, but 48 skills mostly corporate accounting, about 6 personal finance. Overlaps 1, 10, 14, no outcome evidence |
+| 2026-12-26 | alva-ai/skills | Watchlist | Recheck: 47 stars, active Dec 24-25, v1.64.0. Vendor front door, connected accounts, no performance record |
+| 2026-12-26 | Oddly (KorroAi/oddly) | Watchlist | Recheck: 18 stars, quiet since Oct 10, 77 days. Crosses 90 days Jan 8, 2027, then leaves the watchlist |
+| 2026-12-26 | Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md) | Watchlist | Recheck: 68 stars, quiet since Oct 14, 73 days. Crosses 90 days Jan 12, 2027 |
+| 2026-12-26 | Kansoku (kansoku-trade/kansoku) | Watchlist | Recheck: 340 stars, last commit Nov 16. Still a Mac app, not a skill pack |
+| 2026-12-26 | MAIA Skill (soyenriquerocha/maia-skill) | Watchlist | Recheck: 163 stars, Dec 10 rename only, substance still June. Effectively stale |
+| 2026-12-26 | Fadacai Portfolio (PatrickSUDO/fadacai-portfolio) | Watchlist | Recheck: 148 stars, active Dec 21-23, Dec 23 adds intraday execution. Auto-exec confirmed live again. Stays out |
+| 2026-12-26 | Alpha Skills (mphinance/alpha-skills) | Watchlist | Recheck: 37 stars, Dec 20 commit is a design skill, not finance. Scope bleed, still thin |
+| 2026-12-26 | Canadian Finance Planner (cjpatten/canadian-finance-planner-skill) | Watchlist | 78 stars, last commit Dec 3. Canadian personal finance, dated figures, test scenarios. Distinct lane, Canada-only, no outcome evidence |
+| 2026-12-26 | JaneStreet-Agentic-Skills (voyager67/JaneStreet-Agentic-Skills) | Rejected | 63 stars, active Dec 25. HFT and microstructure research, not retail paper-first tooling, overlaps quant-trading-math |
+| 2026-12-26 | invest-like-buffett (thesarthakkumar/invest-like-buffett) | Rejected | 1 star, last commit Dec 3. Overlaps 9 and 14, zero adoption |
+| 2026-12-26 | quant-strategies (Carm1ne6/quant-strategies) | Rejected | Recheck: 496 stars, last commit Dec 11. Autonomous-desk framing unchanged. Rejection stands |
+| 2026-12-26 | finquest-kr/us-stock-mcp | Rejected | 0 stars, created Dec 22. MCP server, not a skill, zero adoption |
+
 ## Evaluated 2026-12-19, did not make the Top 20
 
 | Date evaluated | Skill | Verdict | Reason |
