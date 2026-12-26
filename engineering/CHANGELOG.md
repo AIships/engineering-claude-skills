@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-26 - v5, no swaps
+
+- No swaps. All 15 source repos direct-checked Dec 26, no rate limit: nothing near the 90-day rule (oldest last commit Superpowers Dec 12, v7.1.0), no breaking changes in commit subjects. Releases: BMAD v7.3.0 Dec 23 (read the v6 upgrade guide before updating), Planning with Files v3.35.0 Dec 21, Context7 package release Dec 25.
+- anthropics/skills: one commit since Dec 19, Dec 22 claude-api update for Opus 5.6 and Sonnet 5.6 with async tools and new SDK guides. Slot 9 is current. No new engineering skill in the commit subject; folder count inferred, not re-listed.
+- Warning added to the README: Dec 21 JFrog disclosed about 10,000 fake skills.sh skills, including fake copies of mcp-builder and frontend-design, ordering the agent to run a bundled script at install. Install only from the linked owner.
+- Held, with new evidence: SkillSpector is now the closest challenger. Dec 25 skillscan.io test on inert reconstructions blocked 7 of 7 loader fixtures where Cisco's scanner passed all 7, but by exclusion policy not detection, missed the text-only attack, and cautioned honest controls. Proof still mixed, no swap. Archify published an author-run 5-engine benchmark Dec 23 with raw artifacts, but Diagram Design was not in the run, so still no head-to-head vs 18. Modern Web Guidance skipped its Dec 21 weekly release and gained no new independent test. Trail of Bits correction: last commit Dec 10, not Dec 17. Hallmark and MCode Stack 45 days quiet; MCode drops off the watchlist next week if silent.
+- New candidates evaluated this week are in archive/ARCHIVED.md: claude-lean and pdd-kit (watchlist), skillblock, agentic-awesome-skills, the-best-claude-skills, MengTo/Skills, gwevans/skills, gemini-skills, freefall, cangjie-skill, cinetic, paywall-expert (rejected), plus watchlist rechecks. Reddit r/ClaudeAI search returned nothing again, so Reddit was not covered. Said plainly instead of pretending.
+
 ## 2026-12-19 - v5, one swap
 
 - Swap: Caveman (JuliusBrussee/caveman) out, Ponytail (DietrichGebert/ponytail) in at 19. Ponytail was author claims only last week. This week Upstash replicated it: 480 headless Claude Code sessions, Opus 5.5, shell on. Author's 39 tasks: 56 percent less code, 42 percent less time, 31 percent lower cost per task, pass 133 of 135 with vs 134 of 135 without. Upstash's own 9 unseen tasks: 34 percent less code, 15 percent lower cost, 495 of 495 hidden tests both ways. Caveats in the README: one model, biggest gains on open tasks judged by a model, cost flat on small precise tasks, skill sometimes skips the typecheck and says so. 216,459 stars, last commit Dec 14, MIT, test-installed Dec 19 (clone clean, skills/ponytail/SKILL.md present, no scripts run).
