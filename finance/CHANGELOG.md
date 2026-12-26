@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-26, v1, no swaps
+
+- No swaps, slot 20 stays open on purpose. All 19 entries direct-checked Dec 26. Nothing crossed the 90-day rule, no entry broke, and no entry gained a verified performance record. That sentence is still true for the whole list.
+- January cliff, nobody revived: Serenity Oct 6 (81 days quiet, crosses Jan 4), Trader Skill Oct 14 (73, Jan 12), Day Trader Oct 20 (67, Jan 18, stars up to 13,422 anyway), Finance Skills Oct 25 (62, Jan 23), Portfolio123 Oct 31 (56, Jan 29), Anti-Gambling Nov 2 (54, Jan 31). Serenity's replacement gets decided at the Jan 2 curation, before it crosses. global-stock-data is still the strongest ready alternate and still duplicates slot 6 today.
+- Active this week: tradermonty Dec 26 (11,288 stars), a-stock-data v3.11.3 Dec 26, AI Berkshire Dec 25, OpenAccountants Dec 26, FinLab docs Dec 26, staskh Dec 23, Longbridge Dec 23. anthropics/financial-services still Nov 30. No breaking or license-change commits seen. Longbridge added time-condition order docs (--delayed-until); approval gating for those was not direct-verified, caveat added to the README.
+- Slot 20 stays open because the candidates still do not clear the bar: risk-aware-trading-agents still has no SKILL.md anywhere (root and code search checked Dec 26), UZI's scanner flag is still unresolved, AlphaGBM and alva are vendor front doors, quant-trading-math is 17 days old and quiet since Dec 10 with its 12 test files unrun, GAJETOso is mostly corporate accounting (license now verified MIT). Watchlist added Canadian Finance Planner. Oddly 77 days quiet, exits Jan 8 if silent. Excel Analyst Pro 73 days, exits Jan 12. New candidates evaluated this week are in archive/ARCHIVED.md.
+
 ## 2026-12-19, v1, no swaps
 
 - No swaps, slot 20 stays open on purpose. Nothing crossed the 90-day rule, no entry broke, and no entry gained a verified performance record. That sentence is still true for the whole list.
