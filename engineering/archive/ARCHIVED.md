@@ -4,6 +4,30 @@ Nothing here is deleted. A skill moves here when it leaves the Top 20, and every
 
 The only things that skip the archive are trash: dead repos with no README, broken installs that cannot be fixed, spam, or duplicates with nothing new. Those are not worth the bytes.
 
+## Evaluated 2026-12-26
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2026-12-26 | SkillSpector (NVIDIA/SkillSpector) | Watchlist | Recheck: 30,740 stars, last commit Dec 18. Dec 21 JFrog LeaderboardCoup (about 10,000 fake skills.sh skills, install-time script execution) raises its relevance. Dec 25 skillscan.io reconstruction test blocked 7 of 7 loader fixtures by exclusion policy, missed text-only attack, cautioned honest controls. Closest challenger, proof still mixed |
+| 2026-12-26 | Modern Web Guidance (GoogleChrome/modern-web-guidance) | Watchlist | Recheck: 31,824 stars, v1.0.5 Dec 14, no Dec 21 weekly release, no new independent test. Two negative independent tests stand. Still held |
+| 2026-12-26 | Context Mode (mksglu/context-mode) | Watchlist | Recheck: 44,644 stars, active Dec 26. No new outcome evidence, still blocked by stet.sh |
+| 2026-12-26 | Archify (tt-a1i/archify) | Watchlist | Recheck: 114,343 stars, active Dec 26. Author-run 5-engine benchmark Dec 23, raw artifacts published, Diagram Design not included. Still no head-to-head vs 18 |
+| 2026-12-26 | Trail of Bits skills (trailofbits/skills) | Watchlist | Recheck: 9,169 stars, last commit Dec 10 (correction to Dec 19 note). Overlaps 20, no detection benchmark |
+| 2026-12-26 | Hallmark (Nutlope/hallmark) | Watchlist | Recheck: 72,882 stars, last commit Nov 11, 45 days quiet. Still no head-to-head vs 13 and 14 |
+| 2026-12-26 | MCode Stack (MiniMax-AI/mcode-stack) | Watchlist | Recheck: 798 stars, last commit Nov 11, 45 days quiet, weakest watchlist item. Drops off next week if silent |
+| 2026-12-26 | claude-lean (JacobTheJacobs/claude-lean) | Watchlist | 509 stars, last commit Dec 22. Token optimizer. Author savings numbers inconsistent, one small independent cost test Dec 25 about 18 percent lower median cost on one task. Overlaps 19, far thinner evidence than Ponytail |
+| 2026-12-26 | pdd-kit (githubnext/pdd-kit) | Watchlist | 1,117 stars, release 0.0.19 Dec 26. Formal verification kit (TLA, Verus), distinct job, very early, no outcome evidence |
+| 2026-12-26 | skillblock (chen9965/skillblock) | Rejected | 254 stars, last commit Dec 22. Finds hidden ads in skills, narrow, overlaps SkillSpector, no detection evidence |
+| 2026-12-26 | agentic-awesome-skills (sickn33/agentic-awesome-skills) | Rejected | 55,177 stars, active Dec 26. Catalog of about 3,967 skills, not a skill |
+| 2026-12-26 | the-best-claude-skills (zidniryi/the-best-claude-skills) | Rejected | 1 star, last commit Dec 25. Catalog of 313 skills, not a skill |
+| 2026-12-26 | MengTo/Skills | Rejected | 14,151 stars, last commit Dec 21. Design and video skills, overlaps 10, 13, 14, no outcome evidence |
+| 2026-12-26 | gwevans/skills | Rejected | 661 stars, last commit Dec 26. Personal collection, overlaps 13 and 14, no evidence |
+| 2026-12-26 | gemini-skills (google-gemini/gemini-skills) | Rejected | 8,284 stars, last commit Dec 18. Official Gemini API skills, wrong list: this is Claude skills, slot 9 covers the job |
+| 2026-12-26 | freefall (walidboulanouar/freefall) | Rejected | 44,256 stars, last commit Dec 26. Desktop agent tool, not a skill |
+| 2026-12-26 | cangjie-skill (kangarooking/cangjie-skill) | Rejected | 13,966 stars, last commit Dec 20. Extracts skills from books and videos, overlaps 7, no outcome evidence |
+| 2026-12-26 | cinetic (Leonxlnx/cinetic) | Rejected | 13,534 stars, last commit Dec 19. Cinematic launch films, creative video, out of scope |
+| 2026-12-26 | paywall-expert (adaptyteam/paywall-expert) | Rejected | 1,213 stars, last commit Dec 24. Paywall and pricing, product and marketing, not engineering |
+
 ## Dropped 2026-12-19
 
 | Date dropped | Skill | Replaced by | Reason |
