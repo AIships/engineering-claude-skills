@@ -2,9 +2,9 @@
 
 A weekly curated list for retail investors and traders. Ranked by outcomes, not checklists.
 
-Last updated Dec 19, 2026 (v1, no swaps). 19 of 20 slots filled. Slot 9 filled Nov 28 (see changelog); slot 20 still open on purpose. We do not pad.
+Last updated Dec 26, 2026 (v1, no swaps). 19 of 20 slots filled. Slot 9 filled Nov 28 (see changelog); slot 20 still open on purpose. We do not pad.
 
-Star counts in the table checked Nov 28, 2026, except #2 checked Dec 19 (11,096, committed Dec 19). All 19 entries were direct-checked Dec 19, including the 10 left unverified by last week's rate limit. Stars move daily. Treat them as an adoption signal, not proof of quality.
+Star counts in the table checked Nov 28, 2026, except #2 checked Dec 26 (11,288, committed Dec 26). All 19 entries were direct-checked Dec 26. Stars move daily. Treat them as an adoption signal, not proof of quality.
 
 ## The honest part first
 
@@ -22,7 +22,7 @@ Out: crypto pump bots, guaranteed-returns hype, signal-selling, anything that pl
 | # | Skill | Lane | Stars | What it does |
 |---|---|---|---|---|
 | 1 | [Claude for Financial Services](https://github.com/anthropics/financial-services) | Investing research | 41.6k | Anthropic's official finance plugins: comps, DCF, LBO, earnings, 3-statement models, plus named research agents |
-| 2 | [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills) | Investing process | 11.1k | 74 skills for individual investors: regime checks, screeners, position sizing, trade planning, journaling, postmortems |
+| 2 | [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills) | Investing process | 11.3k | 74 skills for individual investors: regime checks, screeners, position sizing, trade planning, journaling, postmortems |
 | 3 | [Day Trader Skill](https://github.com/Jakeschincariol/day-trader-skill) | Trading | 10.0k | 11 skills: chart scanner, news monitor, entry timer, exit planner, a 10,000-replay setup tester, risk and budget gates |
 | 4 | [Finance Skills](https://github.com/himself65/finance-skills) | Investing research | 3.6k | Analysis library: correlation, liquidity, market analysis, TradingView reader |
 | 5 | [Trader Skill](https://github.com/Jakeschincariol/trader-skill) | Investing research | 2.2k | 13F copycat portfolios from SEC filings, Congress trade tracker, earnings analyst, tax lots, rebalancing |
@@ -46,8 +46,8 @@ Out: crypto pump bots, guaranteed-returns hype, signal-selling, anything that pl
 
 - **1, Financial Services:** built for professionals. Its data connectors (CapIQ, FactSet, Morningstar) need paid subscriptions. Agents draft work for human sign-off, they do not recommend or execute.
 - **2, Trading Skills:** explicitly not a signal service, places no orders. Many screeners need an FMP API key. The starter path runs on free data.
-- **3, Day Trader Skill:** flag: no commit since Oct 20, 60 days quiet as of Dec 19, stars still climbing to 12,635. Stars are not maintenance. Crosses the 90-day rule Jan 18, 2027 if it stays quiet. Paper trading is the default and no order goes through without your yes. One reviewer rates it high risk if you connect the broker. The 10,000-replay tester is a disclosed Monte Carlo method, not a track record.
-- **5, Trader Skill:** flag: no commit since Oct 14, 66 days quiet as of Dec 19. Crosses the 90-day rule Jan 12, 2027 if it stays quiet.
+- **3, Day Trader Skill:** flag: no commit since Oct 20, 67 days quiet as of Dec 26, stars still climbing to 13,422. Stars are not maintenance. Crosses the 90-day rule Jan 18, 2027 if it stays quiet. Paper trading is the default and no order goes through without your yes. One reviewer rates it high risk if you connect the broker. The 10,000-replay tester is a disclosed Monte Carlo method, not a track record.
+- **5, Trader Skill:** flag: no commit since Oct 14, 73 days quiet as of Dec 26. Crosses the 90-day rule Jan 12, 2027 if it stays quiet.
 - **6, A-Stock Data:** a data layer, not a strategy. It makes no decision claims. US-only investors may prefer the watchlist's global-stock-data instead.
 - **7, Trading Skills (options):** one stop-loss skill can place orders, only with an explicit flag. Approval-gated, not autonomous.
 - **8, OpenMobius:** ICT/SMC is a contested methodology. Listed as a knowledge base, not as proof of anything.
@@ -55,10 +55,10 @@ Out: crypto pump bots, guaranteed-returns hype, signal-selling, anything that pl
 - **10, OpenAccountants:** AGPL-3.0 license, the one licensing caveat on this list. Its verification method is the strongest here: answers sourced to law, not model memory.
 - **11, FinLab:** no LICENSE file found in the repo as of Nov 15. Vendor platform, full use needs a FinLab account.
 - **14, Finance Assistant:** tiny adoption (55 stars). It is here because the personal finance lane is nearly empty and this one is genuinely built: deterministic calculators, data never leaves your machine, 1,630 tests claimed by the author.
-- **16, Longbridge:** portfolio features need a Longbridge account. A data and access layer, not advice.
+- **16, Longbridge:** portfolio features need a Longbridge account. A data and access layer, not advice. Dec 23 docs added time-condition orders (--delayed-until); approval gating for those was not direct-verified Dec 26, so check before you use them.
 - **17, Anti-Gambling Trader:** Traditional Chinese, Taiwan-market focused.
-- **18, Serenity Stock Choke:** one named investor's public method distilled into a skill. A method label, not an endorsement. Flag: 74 days quiet as of Dec 19, no commit since Oct 6. If it stays quiet past Jan 4, 2027 it crosses the 90-day rule and leaves the list. That decision gets made at the Jan 2 curation, before it crosses.
-- **19, Portfolio123:** needs a paid Portfolio123 subscription. 25 stars is minimal adoption, the weakest pass on this list, and now 49 days quiet since Oct 31. Crosses the 90-day rule Jan 29, 2027 if it stays quiet.
+- **18, Serenity Stock Choke:** one named investor's public method distilled into a skill. A method label, not an endorsement. Flag: 81 days quiet as of Dec 26, no commit since Oct 6. If it stays quiet past Jan 4, 2027 it crosses the 90-day rule and leaves the list. That decision gets made at the Jan 2 curation, before it crosses.
+- **19, Portfolio123:** needs a paid Portfolio123 subscription. 25 stars is minimal adoption, the weakest pass on this list, and now 56 days quiet since Oct 31. Crosses the 90-day rule Jan 29, 2027 if it stays quiet.
 
 January warning: six entries cross the 90-day rule in January 2027 if nobody ships: Serenity Jan 4, Trader Skill Jan 12, Day Trader Jan 18, Finance Skills Jan 23, Portfolio123 Jan 29, Anti-Gambling Trader Jan 31. That is the real story of this list right now. Replacements get decided the Saturday before each crossing, not after.
 
@@ -66,19 +66,21 @@ January warning: six entries cross the 90-day rule in January 2027 if nobody shi
 
 Did not make v1. First in line if a slot opens:
 
-- risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents): AI trading agents for US stocks with minute-level news replay, no look-ahead bias, frozen 2020/2022/2026 markets, paper-trading agents ranked vs SPY on a public leaderboard. Active again Dec 17, 570 stars. Root listing checked direct Dec 19: no SKILL.md, no skills/ directory. The leaderboard is honest: the best LLM is +7.2% in 2026 vs SPY +12.1%, buying the market won. Still blocked on the same point: it is a pip package and MCP server, not a native Claude skill. First in line if it ships one
-- UZI-Skill (wbh604/UZI-Skill): value-investing research, 22-dimension reports and 66 investor personas, 7,848 stars, MIT, last commit Dec 11. Held: overlaps 9 and 4, mostly Chinese, no performance record, and one scanner flagged it dangerous with 168 findings (author claims false positives, unresolved). Needs a direct code read and test-install before any slot talk
+- risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents): AI trading agents for US stocks with minute-level news replay, no look-ahead bias, frozen 2020/2022/2026 markets, paper-trading agents ranked vs SPY on a public leaderboard. 575 stars, last commit Dec 17. Root listing and code search checked direct Dec 26: still no SKILL.md anywhere. The leaderboard is honest: the best LLM is +7.2% in 2026 vs SPY +12.1%, buying the market won. Still blocked: it is a pip package and MCP server, not a native Claude skill. First in line if it ships one
+- UZI-Skill (wbh604/UZI-Skill): value-investing research, 22-dimension reports and 66 investor personas, 7,878 stars, MIT, active again Dec 21. Held: overlaps 9 and 4, mostly Chinese, no performance record, and one scanner flagged it dangerous with 168 findings (author claims false positives, unresolved). Needs a direct code read and test-install before any slot talk
 - AlphaGBM Skills (AlphaGBM/skills): 3,456 stars, MIT, active Dec 19, 28-29 stock and options skills. Honest labeling (scores are not win rates, synthetic demo labeled). Held: vendor front door, live data needs an API key and burns account quota, overlaps 7 and 4, no performance record
-- quant-trading-math (51bodila/quant-trading-math): deterministic trading math functions instead of LLM arithmetic, SKILL.md plus MCP server, MIT. Created Dec 9, 4,105 stars at 10 days old, which is viral, not adoption. Distinct job, too young. Revisit late Dec or early Jan and verify the test suite passes
-- global-stock-data (simonlin1212/global-stock-data): US/global sibling of 6, 2,090 stars. Revived: v2.4.0 Dec 14 adds HK/US K-line backup, US funds layer, sovereign bonds. Same author and same data-layer job as 6, so still watchlist, but now the strongest ready alternate if a January drop needs a fill
+- quant-trading-math (51bodila/quant-trading-math): deterministic trading math functions instead of LLM arithmetic, SKILL.md plus MCP server, MIT. Created Dec 9, 4,183 stars at 17 days old, quiet since Dec 10. Tests folder has 12 test files, not run yet, so passing is unverified. Distinct job, too young and quiet since launch week. Revisit early Jan with a test run and test-install
+- global-stock-data (simonlin1212/global-stock-data): US/global sibling of 6, 2,126 stars, last commit Dec 14 (v2.4.0). Same author and same data-layer job as 6, so still watchlist, but the strongest ready alternate if a January drop needs a fill
 - Kansoku (kansoku-trade/kansoku): trading discipline skills inside a Mac stock app. 339 stars, v0.43.6 desktop release Nov 16. License unclear, app-first, not a skill pack
 - MAIA Skill (soyenriquerocha/maia-skill, owner renamed from Hainrixz): multi-agent market analysis, multi-asset including crypto, overlaps 4. Dec 10 commit is the rename chore only; substantive work still June. Effectively stale, likely leaves the watchlist in January
 - Fadacai Portfolio (PatrickSUDO/fadacai-portfolio): research framework with a thesis ledger. Traditional Chinese. Extremely active with honest methodology: pre-registered shadow-account conditions, published "no edge" findings. But it is a personal system (clone a workspace, fill .env with your own keys and broker creds, Telegram auto-push, scheduled runners), not a distributable skill, and a Dec 17 commit of 16 auto-exec safety fixes confirms automatic order placement is live and central. Stays watchlist until it ships as an installable skill without auto-exec
 - Alpha Skills (mphinance/alpha-skills): backtesting and edge research, 33 stars, edge claims unverified. New order-lifecycle-safety skill and a skill-warden linter are a good safety angle, still thin
-- Oddly (KorroAi/oddly): SEC odd-lot tender offer scanner with backtest. 18 stars, AGPL, quiet since Oct 10, 70 days. Genuinely distinct niche, minimal adoption, crosses the 90-day rule Jan 8, 2027 if no commit, then it leaves the watchlist
-- Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md): DCF and modeling toolkit, overlaps 1, license not standardized, quiet since Oct 14, 66 days, crosses 90 days Jan 12, 2027
+- Oddly (KorroAi/oddly): SEC odd-lot tender offer scanner with backtest. 18 stars, AGPL, quiet since Oct 10, 77 days. Genuinely distinct niche, minimal adoption, crosses the 90-day rule Jan 8, 2027 if no commit, then it leaves the watchlist
+- Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md): DCF and modeling toolkit, overlaps 1, license not standardized, quiet since Oct 14, 73 days, crosses 90 days Jan 12, 2027
 - alva-ai/skills: one skill that signs the agent into the Alva platform, 250+ data sources, cloud backtesting. 47 stars, active Dec 17. Vendor front door with connected accounts, far less adoption than AlphaGBM or Longbridge. Watch, do not add
-- GAJETOso/financeskills: personal finance skills (budgeting, debt payoff, retirement, net worth) with evals folders. 55 stars, active Dec 18. Personal finance is the emptiest lane here, which earns the watchlist spot, but it is new, license and install not direct-verified, no outcome evidence. Revisit in January
+- GAJETOso/financeskills: 56 stars, last commit Dec 18. License now verified MIT, with INSTALLATION.md and a marketplace, but 48 skills are mostly corporate accounting and only about 6 are personal finance. Overlaps 1, 10, and 14, no outcome evidence. Still watchlist
+
+- Canadian Finance Planner (cjpatten/canadian-finance-planner-skill): Canadian personal finance with dated figures checked Dec 3 and test scenarios. 78 stars, last commit Dec 3. Distinct lane, Canada-only, no outcome evidence. Watchlist
 
 ## Left out on purpose
 
