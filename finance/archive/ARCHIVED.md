@@ -2,6 +2,29 @@
 
 Nothing here is deleted. Every candidate gets an entry, in or out, with a date and a reason. The only things that skip the archive are trash: dead repos with no README, broken installs, spam, duplicates with nothing new. About 35 trash repos were dropped without entries on day one (zero-star one-offs, a repo that now 404s, NFT and prediction-market bots, marketing clones).
 
+## Dropped 2027-01-02
+
+| Date dropped | Skill | Replaced by | Reason |
+|---|---|---|---|
+| 2027-01-02 | Serenity Stock Choke (fadewalk/serenity-stock-choke) | Global Stock Data (simonlin1212/global-stock-data) | 541 stars, no commit since Oct 6, 88 days quiet at the Jan 2 check, crosses the 90-day rule Jan 4. Decision was set for Jan 2, before the crossing. One investor's method, no performance record. Archived, not deleted. It can come back if it ships again and beats a slot |
+
+## Evaluated 2027-01-02
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2027-01-02 | Global Stock Data (simonlin1212/global-stock-data) | In | Took slot 18 from Serenity. 2,143 stars, last commit Dec 14 (v2.4.0), Apache-2.0. US and HK data layer, 18 layers, 60+ endpoints, 28 sources, zero auth, compliance tier per source. Test-installed Jan 2: root SKILL.md present, valid frontmatter, no scripts run. Caveat: SKILL.md about 241 KB, real context cost. No performance record, it makes no decision claims |
+| 2027-01-02 | risk-aware-trading-agents (jackson-cmd/risk-aware-trading-agents) | Watchlist | Recheck: 577 stars, last commit Dec 17. Still no SKILL.md. Still blocked, still first in line if it ships a native skill |
+| 2027-01-02 | UZI-Skill (wbh604/UZI-Skill) | Watchlist | Recheck: 7,915 stars, v3.10.0 Dec 31. Scanner flag still unresolved, overlaps 9 and 4, no performance record |
+| 2027-01-02 | AlphaGBM Skills (AlphaGBM/skills) | Watchlist | Recheck: 3,683 stars, last commit Dec 19. Still vendor front door, overlaps 7 and 4 |
+| 2027-01-02 | quant-trading-math (51bodila/quant-trading-math) | Watchlist | Recheck: 4,310 stars, still quiet since Dec 10, tests still unrun. Distinct job, launch-week spike then silence. Revisit only if it ships again |
+| 2027-01-02 | Oddly (KorroAi/oddly) | Watchlist | Recheck: 18 stars, quiet since Oct 10, 84 days. Crosses 90 days Jan 8, then leaves the watchlist |
+| 2027-01-02 | Excel Analyst Pro (jeremylongshore/excel-analyst-pro-skill-md) | Watchlist | Recheck: 69 stars, quiet since Oct 14, 80 days. Crosses 90 days Jan 12 |
+| 2027-01-02 | Fadacai Portfolio (PatrickSUDO/fadacai-portfolio) | Watchlist | Recheck: active Jan 2. Still a personal system with auto-exec live, not a distributable skill. Stays out |
+| 2027-01-02 | GAJETOso/financeskills | Watchlist | Recheck: 57 stars, active Jan 1. Still mostly corporate accounting, overlaps 1, 10, 14, no outcome evidence |
+| 2027-01-02 | alva-ai/skills | Watchlist | Recheck: 47 stars, last commit Dec 29. Vendor front door, connected accounts, no performance record |
+| 2027-01-02 | quant-strategies (Carm1ne6/quant-strategies) | Rejected | Recheck: 594 stars, last commit Dec 11. Autonomous-desk framing unchanged. Rejection stands |
+| 2027-01-02 | invest-like-buffett (thesarthakkumar/invest-like-buffett) | Rejected | Recheck: 1 star, last commit Dec 3. Overlaps 9 and 14, zero adoption. Rejection stands |
+
 ## Evaluated 2026-12-26, did not make the Top 20
 
 | Date evaluated | Skill | Verdict | Reason |
