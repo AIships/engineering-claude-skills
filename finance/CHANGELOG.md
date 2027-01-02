@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-02, v2, one swap
+
+- Swap at 18: Serenity Stock Choke out, Global Stock Data in. Serenity stayed quiet since Oct 6, 88 days at this check, and would cross the 90-day rule Jan 4. The decision was set for today, before the crossing, and nothing revived it. It moves to archive, not deleted. Global Stock Data (simonlin1212/global-stock-data) is the US and HK sibling of slot 6 by the same author: 18 layers, 60+ endpoints, 28 sources, zero auth, each source labeled with a compliance tier. 2,143 stars, last commit Dec 14 (v2.4.0), Apache-2.0, test-installed Jan 2 (root SKILL.md present, valid frontmatter, no scripts run). Caveat in the README: the SKILL.md is about 241 KB, so it costs real context. A data layer, not a strategy. It makes no decision claims, and no entry on this list has a verified performance record. That sentence is still true for the whole list.
+- January cliff shrank: Finance Skills shipped again Dec 26 and Anti-Gambling Trader shipped v0.4.4 Dec 30, so their crossings are off. Still crossing if quiet: Trader Skill Jan 12 (80 days quiet, decision Jan 9), Day Trader Jan 18 (74 days, stars 14,163 anyway), Portfolio123 Jan 29 (63 days). All 19 entries direct-checked Jan 2. anthropics/financial-services still Nov 30, official source. No breaking or license-change commits seen.
+- Slot 20 stays open. risk-aware-trading-agents still has no SKILL.md (last commit Dec 17, 577 stars). UZI shipped v3.10.0 Dec 31 but the scanner flag is still unresolved. quant-trading-math is still quiet since Dec 10 with its tests unrun. Oddly is 84 days quiet and leaves the watchlist after Jan 8 if silent. Excel Analyst Pro 80 days, exits Jan 12. New candidates evaluated this week are in archive/ARCHIVED.md.
+
 ## 2026-12-26, v1, no swaps
 
 - No swaps, slot 20 stays open on purpose. All 19 entries direct-checked Dec 26. Nothing crossed the 90-day rule, no entry broke, and no entry gained a verified performance record. That sentence is still true for the whole list.
