@@ -4,6 +4,23 @@ Nothing here is deleted. A skill moves here when it leaves the Top 20, and every
 
 The only things that skip the archive are trash: dead repos with no README, broken installs that cannot be fixed, spam, or duplicates with nothing new. Those are not worth the bytes.
 
+## Evaluated 2027-01-02
+
+| Date evaluated | Skill | Verdict | Reason |
+|---|---|---|---|
+| 2027-01-02 | SkillSpector (NVIDIA/SkillSpector) | Watchlist | Recheck: 31,615 stars, last commit Dec 31. Jan 1 Sulat test (6 traps, 6 honest): rules alone 4 of 6 traps and 2 of 6 honest flagged, with an AI model 6 of 6 traps but 5 of 6 honest flagged with one model and 3 of 6 with another. Dec 30 Spellwarden test (155 malicious, 200 harmless, rival vendor-run): with a model 88.4 percent found, 6.5 percent honest flagged, about 18 times the model calls of the leanest scanner. Closest challenger, proof still mixed |
+| 2027-01-02 | Modern Web Guidance (GoogleChrome/modern-web-guidance) | Watchlist | Recheck: 32,238 stars, still v1.0.5 Dec 14, two missed weekly slots, no new independent test. Two negative independent tests stand. Still held |
+| 2027-01-02 | Context Mode (mksglu/context-mode) | Watchlist | Recheck: 45,762 stars, active Jan 2. No new outcome evidence, still blocked by stet.sh |
+| 2027-01-02 | Archify (tt-a1i/archify) | Watchlist | Recheck: 117,169 stars, active Jan 2. Still no head-to-head vs 18, which shipped 2.6.308 Dec 31 |
+| 2027-01-02 | MCode Stack (MiniMax-AI/mcode-stack) | Rejected | Drops off the watchlist as flagged Dec 26: 803 stars, last commit Nov 11, 52 days quiet, no published evals. Weakest watchlist item, now out. Record kept here |
+| 2027-01-02 | tstack (t3dotgg/tstack) | Watchlist | 5,622 stars, last commit Dec 14. 10 daily-driver skills: pull request tracking, taking over half-finished work, modernizing old code. Overlaps 1 to 6, no outcome evidence. Watchlist, low |
+| 2027-01-02 | REA (morluto/rea) | Rejected | Recheck of the Nov 14 rejection: 520,465 stars, active Dec 30, fastest-growing skill repo this week by some counts. Still a niche reverse-engineering tool, MCP server first, not a general software engineering skill. Stars do not change the scope call |
+| 2027-01-02 | agent-sprite-forge (0x0funky/agent-sprite-forge) | Rejected | 17,110 stars, active Jan 2, fastest riser in one weekly count. 2D game assets, sprites and tilemaps. Creative game work, out of scope |
+| 2027-01-02 | Hallmark (Nutlope/hallmark) | Watchlist | Recheck: 74,337 stars, last commit Nov 11, 52 days quiet. Still no head-to-head vs 13 and 14 |
+| 2027-01-02 | Trail of Bits skills (trailofbits/skills) | Watchlist | Recheck: 9,275 stars, last commit Dec 10. Overlaps 20, no detection benchmark |
+| 2027-01-02 | claude-lean (JacobTheJacobs/claude-lean) | Watchlist | Recheck: 514 stars, last commit Dec 22. No new evidence, overlaps 19 |
+| 2027-01-02 | pdd-kit (githubnext/pdd-kit) | Watchlist | Recheck: 1,230 stars, last commit Dec 26, 0.0.20 prepared. Distinct job, very early, no outcome evidence |
+
 ## Evaluated 2026-12-26
 
 | Date evaluated | Skill | Verdict | Reason |
