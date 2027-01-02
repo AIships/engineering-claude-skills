@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-02 - v5, no swaps
+
+- No swaps. All 15 source repos direct-checked Jan 2: nothing near the 90-day rule (oldest last commits Superpowers Dec 12, Ponytail Dec 14, Security Audit Dec 17), no breaking changes in commit subjects. anthropics/skills still on the Dec 22 claude-api commit, so no new engineering skill. Planning with Files v3.37.5 Jan 2, Addy Osmani agent-skills 0.6.22 Dec 30, Diagram Design 2.6.308 Dec 31.
+- Held, with new evidence: SkillSpector got two independent tests and still does not clear the bar. Jan 1 Sulat test (6 traps, 6 honest): rules alone 4 of 6 traps, 2 of 6 honest flagged; with an AI model 6 of 6 traps but 5 of 6 honest flagged with one model, 3 of 6 with another. Dec 30 Spellwarden test (155 malicious, 200 harmless, run by a rival scanner maker): with a model, 88.4 percent of malicious found, 6.5 percent of honest flagged, at about 18 times the model calls of the leanest scanner. Closest challenger, false positives and cost still block it. Modern Web Guidance still on v1.0.5 Dec 14, two missed weekly slots, no new independent test. Archify active Jan 2, still no head-to-head vs 18.
+- Watchlist change: MCode Stack drops off, as flagged last week. Last commit Nov 11, 52 days quiet, no evals. It is in archive, not deleted. tstack joins the watchlist low.
+- New candidates evaluated this week are in archive/ARCHIVED.md: tstack (watchlist), REA and agent-sprite-forge (rejected), plus watchlist rechecks.
+
 ## 2026-12-26 - v5, no swaps
 
 - No swaps. All 15 source repos direct-checked Dec 26, no rate limit: nothing near the 90-day rule (oldest last commit Superpowers Dec 12, v7.1.0), no breaking changes in commit subjects. Releases: BMAD v7.3.0 Dec 23 (read the v6 upgrade guide before updating), Planning with Files v3.35.0 Dec 21, Context7 package release Dec 25.
